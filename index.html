@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#193f35">
+<meta name="description" content="A Memorial Day weekend in Yosemite. Explore a two- or three-night itinerary, hikes, Wawona cabins and driving plans for 11 friends.">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Yosemite 2027 — Our Memorial Day Weekend</title>
+<style>
+:root{--paper:#faf8f0;--green:#193f35;--muted:#5a7062;--line:#dedfd3;--orange:#ad4828;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--paper);color:var(--green);font:15px Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+button,a{touch-action:manipulation;cursor:pointer}
+button{border:0;background:none;padding:0}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #d28c45;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand{font-family:var(--serif);font-weight:normal}
+h2{font-size:clamp(35px,4vw,54px);letter-spacing:-.045em;line-height:1.1}
+h3{font-size:26px;letter-spacing:-.035em;line-height:1.12}
+p{color:var(--muted);line-height:1.62;margin-top:10px;max-width:700px}
+svg{vertical-align:middle;flex-shrink:0}
+.wrap{width:min(1180px,88%);margin:auto}
+header{position:sticky;top:0;z-index:8;background:#faf8f0f7;border-bottom:1px solid #193f3510;backdrop-filter:blur(10px)}
+.flex,header .wrap,nav,.brand,.meta,.meta span,.btn,.eyebrow,.segment{display:flex;align-items:center;gap:18px}
+.flex,header .wrap{justify-content:space-between}
+header .wrap{height:74px}
+.brand{font-size:23px;font-weight:bold;letter-spacing:-1px;gap:10px;text-decoration:none;white-space:nowrap}
+nav{gap:29px}nav a{text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+nav a:hover,.link:hover{color:var(--orange)}
+.btn{display:inline-flex;justify-content:center;gap:9px;border-radius:80px;background:var(--green);color:white;padding:15px 23px;font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;transition:.2s;white-space:nowrap}
+.btn:hover{background:#2e604e;transform:translateY(-2px)}
+.btn.small{padding:12px 18px;font-size:13px}
+.btn.outline{border:1px solid #b6c3b6;color:var(--green);background:transparent}
+.hero{height:clamp(405px,35vw,555px);position:relative;isolation:isolate;overflow:hidden;background:#fff2ce}
+.hero canvas{width:100%;height:100%;position:absolute;inset:0;z-index:-2}
+.hero .wrap{height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-bottom:3%}
+.eyebrow,.kicker{font-size:11px;letter-spacing:2.2px;font-weight:700;text-transform:uppercase;gap:9px;line-height:1.5;color:var(--orange)}
+.hero h1{font-size:clamp(92px,10.1vw,159px);letter-spacing:-.078em;line-height:1.06;margin:5px 0 18px -6px}
+.meta{font-size:16px;font-weight:500}.meta span{gap:8px}
+.divider{width:1px;height:19px;background:#193f3550}
+.hero .btn{margin-top:30px;padding:16px 25px}
+.heroLabel{position:absolute;right:4%;bottom:20px;color:#fffce9;display:flex;align-items:center;gap:6px;font-size:11px;letter-spacing:1px;text-shadow:0 1px 6px #122d28;font-weight:bold}
+section{padding:67px 0}
+#itinerary{padding-top:49px}
+.segment{display:inline-flex;gap:4px;padding:5px;border-radius:80px;background:#ebeade;flex-shrink:0}
+.segment button{padding:11px 20px;font-size:13px;font-weight:bold;border-radius:50px;white-space:nowrap}
+.segment button[aria-pressed=true]{background:var(--green);color:white}
+.topline{margin-bottom:27px;flex-wrap:wrap}
+.cards,.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.cards.three,.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.day,.stay,.fullDay{border:1px solid var(--line);background:#fffef9;border-radius:17px;overflow:hidden;position:relative;text-align:left;display:flex;flex-direction:column}
+.day{transition:.22s}
+.day:hover{transform:translateY(-5px);box-shadow:0 12px 25px #2f41251a}
+.day canvas{display:block;width:100%;aspect-ratio:460/246;object-fit:cover}
+.badge{position:absolute;left:13px;top:13px;font-size:10px;letter-spacing:1.1px;font-weight:bold;background:#fffbeded;color:var(--green);border-radius:30px;padding:7px 11px;text-transform:uppercase}
+.dayInfo,.stayBody{padding:20px 19px 18px;display:flex;flex-direction:column;align-items:flex-start;flex:1;width:100%}
+.kicker{letter-spacing:1.5px;font-size:10.5px}
+.day h3{font-size:25px;margin-top:8px}
+.day p,.stayBody p{font-size:13px;line-height:1.55;margin-bottom:20px}
+.cardfoot{margin-top:auto;width:100%;font-size:12px;font-weight:700;gap:5px}
+.round{width:31px;height:31px;border-radius:50%;background:#eef1e7;display:grid;place-items:center}
+.day:hover .round{background:var(--green);color:white}
+.note{display:flex;align-items:flex-start;gap:13px;background:#efeede;border-radius:13px;padding:19px 21px;font-size:14px;line-height:1.65;margin-top:22px}
+.note svg{margin-top:2px}
+.link,.allbar button,.event a,.route a{font-size:13px;font-weight:600}
+.allbar{margin-top:20px;flex-wrap:wrap;gap:10px}
+small,.smallprint{color:var(--muted);font-size:12px;line-height:1.6}
+.allbar button{display:flex;align-items:center;gap:7px;padding:8px 0}
+.fullDay{padding:26px;margin-top:15px}
+.fullDay h3{font-size:28px;margin:7px 0 18px}
+.green,footer{background:#173e35;color:#f9f5e7}
+.green p,footer p{color:#c2d5c9}
+section .eyebrow{margin-bottom:12px}
+.green .eyebrow{color:#f2ba6c}
+.green .segment{background:#ffffff15}
+.green .segment button[aria-pressed=true]{background:#f5e9c9;color:#1b4336}
+.hike{background:#244b40;border:1px solid #ffffff1c;border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.hike .flex{align-items:flex-start;gap:10px}
+.hike .area{color:#abc9ba;font-size:10px;text-transform:uppercase;letter-spacing:1.2px;font-weight:bold;margin-top:14px}
+.hike h3{font-size:25px;margin:11px 0 7px}
+.hike p{font-size:13px;color:#cfdfd6;margin:6px 0 17px}
+.pill{padding:6px 10px;font-size:10px;border-radius:40px;background:#3d6c55;color:#e7f5d7;font-weight:700}
+.pill.mod{background:#78502d;color:#ffdfab}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:6px;padding-top:15px;border-top:1px solid #ffffff22;margin-top:auto}
+.metrics b{white-space:nowrap}
+.metrics small{font-size:10px;color:#aac7ba;display:block;margin-top:5px}
+.hike a{color:#f3cf91;margin-top:19px;font-size:12px;font-weight:600;text-decoration:none}
+.hike a:hover{text-decoration:underline}
+.greenNote{font-size:13px;color:#c6d9cb;line-height:1.7;margin-top:23px;display:flex;gap:10px}
+#cabins{margin-top:28px}
+.stay.selected{outline:2px solid #2a5c45;outline-offset:2px}
+.stayArt{height:145px;overflow:hidden}
+.stayArt svg{width:100%;height:100%}
+.stayBody{padding:22px;align-items:stretch}
+.stayBody h3{margin-bottom:15px}
+.stayStats{display:flex;gap:12px;flex-wrap:wrap}
+.stayStats span{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:bold}
+.stayBody p{font-size:14px;margin:17px 0}
+.stayBody .btn{margin-top:auto}
+.pick{padding:14px 0 0;font-weight:600;font-size:13px}
+.calculator{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:30px;align-items:center;margin-top:29px;background:#e9ecdf;border-radius:17px;padding:29px}
+.calculator p{font-size:13px;margin-top:6px}
+.calculator label{font-size:12px;display:block;margin-bottom:9px;font-weight:bold}
+.money{border:1px solid #c2cabb;border-radius:10px;background:white;display:flex;align-items:center;gap:9px;padding:13px}
+.money input{min-width:0;width:100%;border:0;font-size:18px;background:none}
+#each{font-family:var(--serif);font-size:40px;letter-spacing:-1.6px;overflow-wrap:anywhere}
+#travel{background:#edeada}
+.travelGrid{display:grid;grid-template-columns:1fr 1.04fr;gap:53px;align-items:center}
+.routeArt{background:#e1e7d2;border-radius:20px;overflow:hidden}
+.routeArt svg{width:100%;height:auto;display:block}
+.route{border-top:1px solid #cbd0bc;padding:22px 0 19px;margin-top:18px}
+.route+.route{margin:0}
+.route h3{font-size:24px}
+.route .time{font-weight:bold;color:#a4492a;font-size:13px;white-space:nowrap}
+.route p{font-size:14px;margin:8px 0 10px}
+.meet{padding:18px 20px;background:#fffaf0;border-radius:12px;font-size:14px;line-height:1.65}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:27px}
+.checks label{display:flex;gap:13px;align-items:flex-start;border-bottom:1px solid var(--line);padding:16px 0;cursor:pointer;font-size:14px;line-height:1.55}
+.checks input{width:20px;height:20px;accent-color:var(--green);margin:1px 0 0;flex-shrink:0}
+.checks input:checked+span{text-decoration:line-through;color:#798679}
+.progress{height:7px;background:#e7e5d9;border-radius:20px;overflow:hidden;margin-top:20px}
+#bar{height:100%;background:#64835d;width:0;transition:width .3s}
+#count{font-size:14px;font-weight:bold;white-space:nowrap}
+.sources{margin:32px 0 12px;display:flex;flex-wrap:wrap;gap:12px 20px;font-size:13px}
+footer{padding:40px 0}footer p{font-size:12px}
+footer .btn{background:#f5e6c2;color:#183e35}
+dialog{border:0;border-radius:23px;background:var(--paper);color:var(--green);width:min(580px,93vw);padding:0;max-height:90vh;max-height:90dvh;overflow:auto;box-shadow:0 30px 100px #081c1855}
+dialog::backdrop{background:#0c2722a6;backdrop-filter:blur(5px)}
+body:has(dialog[open]){overflow:hidden}
+.close{position:absolute;right:14px;top:14px;border-radius:50%;width:37px;height:37px;background:#fffaf0;font-size:25px;display:grid;place-items:center;box-shadow:0 2px 10px #0001}
+.dialogArt{width:100%;height:180px;object-fit:cover;display:block}
+.dialogBody{padding:28px}
+.dialogBody h2{font-size:36px;margin:8px 0 15px}
+.timeline{margin:13px 0 8px}
+.event{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:0 0 23px}
+.event:last-child{padding-bottom:5px}
+.event time{font-size:12px;font-weight:bold;color:#aa4a2c;padding-top:3px}
+.event div{position:relative;padding-left:18px;border-left:1px solid #c8d2c3}
+.event div:before{content:'';position:absolute;width:8px;height:8px;left:-5px;top:5px;border-radius:50%;background:#729168;box-shadow:0 0 0 3px var(--paper)}
+.event b{line-height:1.4}
+.event p{font-size:14px;margin-top:5px}
+.event a{display:inline-block;font-size:12px;margin-top:7px}
+.dialogBottom{flex-wrap:wrap;gap:10px;margin-top:23px}
+textarea,#pageLink{width:100%;resize:vertical;border:1px solid #ccd3c6;border-radius:12px;margin:14px 0 12px;padding:13px;font:14px/1.55 Arial;background:#fffef8}
+textarea{height:210px}
+#copied{font-size:13px;color:#35684d;min-height:20px;margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:1000px){
+.wrap{width:91%}nav{gap:18px}.brand{font-size:21px}.hero h1{font-size:10.7vw}
+.hero{height:39vw;min-height:350px}.cards{gap:12px}.dayInfo{padding:16px 14px}.day h3{font-size:21px}.day p{font-size:12px}.stayBody{padding:16px}#hikeGrid{grid-template-columns:repeat(2,1fr)}.travelGrid{gap:28px}.calculator{gap:17px}.stayStats{gap:9px}.stayStats span{font-size:11px}
+}
+@media(max-width:760px){
+.wrap{width:90%}header .wrap{height:95px;display:grid;grid-template-columns:1fr auto;grid-template-rows:55px 39px;gap:0}.brand{font-size:21px}.brand svg{width:34px;height:34px}nav{grid-column:1/3;grid-row:2;justify-content:space-between;gap:8px}nav a{font-size:12px}.btn.small{padding:10px 14px;font-size:12px}html{scroll-padding-top:104px}
+.hero{height:450px}.hero canvas{height:63%;width:184%;left:auto;right:0;top:auto;bottom:0}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(#fff2ce 0%,#fff2ce 37%,#fff2cebd 43%,transparent 62%);z-index:-1}
+.hero .wrap{justify-content:flex-start;padding-top:34px}.hero h1{font-size:clamp(69px,16vw,99px);margin:6px 0 12px -3px}.hero .eyebrow{font-size:10px;letter-spacing:1.7px}.meta{gap:12px;font-size:14px}.meta span{gap:6px}
+.hero .btn{margin-top:22px;padding:13px 19px;font-size:13px}
+.heroLabel{font-size:9px;bottom:12px}
+section{padding:45px 0}#itinerary{padding-top:36px}
+.topline{align-items:flex-start;gap:17px;margin-bottom:20px}p{font-size:14px}
+.cards,.cards.three{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.cards.three .day:last-child{grid-column:1/3}
+.cards.three .day:last-child canvas{aspect-ratio:3.2}
+.day .badge{font-size:9px;top:9px;left:9px;padding:6px 9px}
+.day h3{font-size:22px}.dayInfo{padding:14px}.day p{margin-bottom:14px}.cardfoot{font-size:11px}.round{width:26px;height:26px}
+.day canvas{aspect-ratio:1.45}
+.note{padding:16px;font-size:13px}
+#cabins,.travelGrid,.checks{grid-template-columns:1fr}.stayArt{height:170px}.stayBody{padding:22px}.stayStats{gap:17px}.stayStats span{font-size:13px}
+.calculator{grid-template-columns:1fr 1fr;padding:20px;gap:20px}.calculator>div:first-child{grid-column:1/3}#each{font-size:33px}
+.travelGrid{gap:30px}.routeArt{order:2}.hike{padding:17px}.metrics b{font-size:13px}
+footer .flex{flex-wrap:wrap}.dialogBody{padding:23px}.event{grid-template-columns:63px 1fr;gap:7px}
+}
+@media(max-width:490px){
+#hikeGrid{grid-template-columns:1fr}.hero{height:416px}.hero canvas{width:190%;height:60%}.hero .wrap{padding-top:29px}.hero h1{font-size:18vw}.hero .btn{margin-top:20px}.meta{font-size:13px}.meta svg{width:16px}.day h3{font-size:20px}.dayInfo{padding:13px}.kicker{font-size:9px;letter-spacing:1px}.cardfoot{font-size:10.5px}.day .round{width:22px;height:22px}.day .round svg{width:14px}.segment button{padding:10px 17px}.day canvas{aspect-ratio:1.35}.day .badge{font-size:8px}.fullDay{padding:19px}.calculator{gap:15px}.calculator label{font-size:11px}.dialogBottom .btn{padding:12px 15px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{header,.hero .btn,.segment,.allbar,.pick,.checks input,footer .btn,dialog{display:none!important}.hero{height:280px}.hero h1{font-size:90px}.hero canvas{width:100%;height:100%}section{padding:25px 0}.day,.fullDay,.stay,.hike,.route{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#top" class="brand"><svg width="43" height="43" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25" fill="#1b4638"/><circle cx="32" cy="17" r="7" fill="#f3b36b"/><path d="M5 35 20 13 28 25 34 19 47 35Z" fill="#f6e9c4"/><path d="M7 35 20 20 17 29 22 26 28 35M26 35 34 25 32 33 37 30 44 35" fill="#5c816a"/><path d="M10 38Q20 34 28 38T43 38M16 42Q23 39 34 42" fill="none" stroke="#f7dfac" stroke-width="1.5"/></svg>Weekend Club</a>
+<nav><a href="#itinerary">Itinerary</a><a href="#hikes">Hikes</a><a href="#stays">Stays</a><a href="#travel">Getting there</a></nav>
+<button class="btn small" onclick="sharePlan()"><i data-icon="share"></i>Share plan</button>
+</div></header>
+<main id="top">
+<div class="hero">
+<canvas width="2160" height="750" id="landscape" role="img" aria-label="Illustrated Yosemite Valley at sunrise with Half Dome, pine forest and a winding river"></canvas>
+<div class="wrap"><div class="eyebrow"><i data-icon="sun"></i> Memorial Day Weekend · 2027</div>
+<h1>Yosemite</h1>
+<div class="meta"><span><i data-icon="date"></i><span id="dates">May 28–31, 2027</span></span><i class="divider"></i><span><i data-icon="people"></i>11 friends</span></div>
+<a href="#itinerary" class="btn">Explore the itinerary <i data-icon="down"></i></a></div>
+<div class="heroLabel"><i data-icon="pin"></i> YOSEMITE NATIONAL PARK, CA</div></div>
+<noscript>Enable JavaScript to view the interactive itinerary, hikes and cabin options.</noscript>
+<section id="itinerary" class="wrap">
+<div class="flex topline"><div><h2>The itinerary</h2><p id="intro"></p></div>
+<div class="segment" role="group" aria-label="Trip duration"><button id="n3" aria-pressed="true" onclick="chooseNights(3)">3 nights</button><button id="n2" aria-pressed="false" onclick="chooseNights(2)">2 nights</button></div></div>
+<div class="cards" id="days"></div>
+<div class="allbar flex"><small>Tap a day for times, stops and directions. All times are Pacific.</small><button id="viewAll" onclick="toggleAll()"></button></div>
+<div id="full"></div>
+<div class="note"><i data-icon="info"></i><div id="recommend"></div></div></section>
+<section class="green" id="hikes"><div class="wrap">
+<div class="eyebrow">02 &nbsp; / &nbsp; Out on the trails</div>
+<div class="flex topline"><div><h2>Pick your adventure</h2><p>Waterfalls, granite walls and giant sequoias. There's a route for every pace.</p></div>
+<div class="segment" role="group" aria-label="Filter hikes"><button aria-pressed="true" onclick="filterHikes('All',this)">All</button><button aria-pressed="false" onclick="filterHikes('Easy',this)">Easy</button><button aria-pressed="false" onclick="filterHikes('Moderate',this)">Moderate</button></div></div>
+<div class="grid" id="hikeGrid"></div>
+<div class="greenNote"><i data-icon="info"></i><div>Distances are for the listed trail or loop, excluding walks to shuttle stops. Spring runoff can be powerful. Stay on marked trails, keep away from swift water and wet granite, and check <a target="_blank" rel="noopener" href="https://www.nps.gov/yose/planyourvisit/conditions.htm">current trail conditions</a> before leaving.</div></div></div></section>
+<section id="stays" class="wrap">
+<div class="eyebrow">03 &nbsp; / &nbsp; Home base</div><h2>One cabin for all 11</h2>
+<p>Our pick is Wawona, inside Yosemite's south entrance. It's close to Mariposa Grove and roughly an hour from Yosemite Valley in good traffic.</p>
+<div class="grid" id="cabins"></div>
+<div class="calculator">
+<div><h3>Split the cabin</h3><p id="selectedName"></p><p>Enter Airbnb's full price including taxes and fees.</p></div>
+<div><label for="total">Total for the entire stay</label><div class="money">$<input id="total" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Enter total" oninput="calculate()"></div></div>
+<div aria-live="polite"><div id="each">—</div><small id="nightly">Per person · 11 ways</small></div></div>
+<div class="note"><i data-icon="info"></i><div><strong>Before booking</strong><br>These Airbnb listings advertise enough capacity. Live holiday availability, rates and minimum stays are unverified. Check the date-specific links for 11 adults, confirm parking for three cars, and agree on bed sharing. Cabin artwork is illustrative. Nothing has been booked.</div></div>
+<div style="margin-top:22px"><a id="moreAir" class="link" target="_blank" rel="noopener">See more Wawona Airbnbs for 11 ↗</a></div></section>
+<section id="travel"><div class="wrap travelGrid">
+<div class="routeArt"><svg viewBox="0 0 520 480" role="img" aria-label="Schematic routes from Oakland and Los Angeles through Oakhurst to Wawona and Yosemite Valley">
+<defs>
+<pattern id="land" width="63" height="53" patternUnits="userSpaceOnUse"><path d="M5 25l6-13 6 13h-4l5 8H4l5-8Z" fill="#6f916b" opacity=".19"/></pattern>
+<pattern id="waves" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 12q12-7 24 0t24 0" stroke="#fff" stroke-width="1.5" fill="none" opacity=".4"/></pattern></defs>
+<rect width="520" height="480" fill="#e2e7cc"/>
+<path id="coast" d="M0 0H129L136 61L109 91L115 124L82 147L108 186L106 222L167 310L183 345L251 394L279 428L348 480H0Z" fill="#a6ced0"/>
+<path d="M0 0H129L136 61L109 91L115 124L82 147L108 186L106 222L167 310L183 345L251 394L279 428L348 480H0Z" fill="url(#waves)"/>
+<path d="M172 0L249 122L317 100L348 223L434 356L520 382V0Z" fill="#c8d6b0"/>
+<path d="M172 0L249 122L317 100L348 223L434 356L520 382V0Z" fill="url(#land)"/>
+<g fill="none" stroke="#9db08a" opacity=".55"><path d="M301 0Q341 85 392 86T520 175M313 0Q360 74 399 71T520 158M324 0Q367 60 405 55T520 139M335 0Q377 45 414 38T520 122"/><path d="M154 238Q215 233 240 294T388 365M146 228Q219 222 252 284T393 354M138 218Q222 211 264 274T398 343"/></g>
+<g fill="none" stroke-linecap="round">
+<path d="M107 127Q150 149 185 147T247 184L300 224Q318 231 344 211M333 410Q315 379 324 333T311 268Q306 237 344 211M344 211Q360 198 351 175T365 141Q391 119 379 91T396 60" stroke="#fff9e7" stroke-width="11"/>
+<path d="M107 127Q150 149 185 147T247 184L300 224Q318 231 344 211" stroke="#c35c35" stroke-width="5" stroke-dasharray="9 8"/>
+<path d="M333 410Q315 379 324 333T311 268Q306 237 344 211" stroke="#377a8a" stroke-width="5" stroke-dasharray="9 8"/>
+<path d="M344 211Q360 198 351 175T365 141Q391 119 379 91T396 60" stroke="#214f40" stroke-width="4"/></g>
+<g stroke="#fff9e7" stroke-width="4"><circle cx="107" cy="127" r="10" fill="#c35c35"/><circle cx="333" cy="410" r="10" fill="#377a8a"/><circle cx="344" cy="211" r="7" fill="#214f40"/><circle cx="396" cy="60" r="8" fill="#214f40"/></g>
+<g transform="translate(365 141)"><circle r="22" fill="#214f40" stroke="#fff9e7" stroke-width="4"/><path d="M-12 0 0-11 12 0V11H-12Z" fill="#f9e9ba"/><path d="M-14 0 0-13 14 0" fill="none" stroke="#d56b3c" stroke-width="4"/><rect x="-3" y="3" width="6" height="8" fill="#214f40"/></g>
+<g font-family="Georgia,serif" font-size="22" fill="#183e35" font-weight="bold"><text x="62" y="99">Oakland</text><text x="258" y="445">Los Angeles</text><text x="248" y="140">Wawona</text><text x="210" y="57">Yosemite Valley</text></g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#395744"><text x="124" y="126" fill="#a5482c" font-weight="bold">6 FRIENDS</text><text x="348" y="408" fill="#276574" font-weight="bold">5 FRIENDS</text><text x="362" y="218">Oakhurst</text><text x="187" y="177">CA-99</text><text x="340" y="318">CA-99</text><text x="369" y="186">CA-41</text><text x="255" y="156" font-size="10" letter-spacing="1.4">MEET HERE</text><text x="15" y="463" font-size="11">SCHEMATIC · NOT TO SCALE</text></g>
+<g transform="translate(444 50)"><path d="M-25 20L-5-14L9 6L19-5L34 20Z" fill="#617b69"/><path d="M-14 1L-5-14L5 0L-4-3Z" fill="#fff9e5"/></g>
+</svg></div>
+<div class="travelText"><div class="eyebrow">04 &nbsp; / &nbsp; The road trip</div><h2>Two cities.<br>One destination.</h2>
+<p>Everyone meets inside Yosemite. Suggested departure times include room for stops and holiday traffic.</p>
+<div class="route"><div class="flex"><h3>Oakland · 6 people</h3><span class="time">Leave 9:00 AM</span></div>
+<p>Two cars, three friends each. Take I-580 toward the Central Valley, then CA-99 through Madera and continue through Oakhurst to CA-41. Allow 5–7 hours with stops and holiday delays.</p>
+<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Oakland%2C+CA&amp;destination=Wawona+Store%2C+Yosemite&amp;waypoints=Oakhurst%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open Oakland route ↗</a></div>
+<div class="route"><div class="flex"><h3>Los Angeles · 5 people</h3><span class="time">Leave 7:30 AM</span></div>
+<p>One roomy SUV or minivan if everyone and their luggage fit. Take I-5 north, then CA-99 toward Fresno and CA-41 through Oakhurst. Allow 6–8 hours with stops and holiday delays.</p>
+<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Los+Angeles%2C+CA&amp;destination=Wawona+Store%2C+Yosemite&amp;waypoints=Fresno%2C+CA%7COakhurst%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open LA route ↗</a></div>
+<div class="meet"><b><i data-icon="pin"></i> 3:30 PM · Wawona General Store</b><br>Meet outside the store near the History Center. If anyone is delayed, continue to the confirmed cabin check-in point and regroup there. Save the address offline.<br><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Wawona+General+Store+Yosemite" target="_blank" rel="noopener">View meeting point ↗</a></div></div></div></section>
+<section class="wrap" id="checklist"><div class="flex"><h2>Before we go</h2><span id="count">0 of 8 ready</span></div>
+<div class="progress"><div id="bar"></div></div><div class="checks" id="checks"></div>
+<div class="note"><i data-icon="info"></i><div><strong>2027 park rules still need confirmation.</strong> Check the 2027 policy before committing to travel. The 2026 standard private vehicle fee was $35, or $105 for three cars before applicable passes or nonresident fees. Recheck for 2027.</div></div>
+<div class="sources" id="sources"></div>
+<p class="smallprint">Trip planning references include the National Park Service, Airbnb listing descriptions and The Redwoods in Yosemite. Driving windows are planning estimates. Check dates and trails again before the trip. Checklist progress stays on this device.</p></section>
+</main>
+<footer><div class="wrap flex"><div><h3>See you in the mountains.</h3><p id="footerDates"></p></div><button class="btn" onclick="sharePlan()"><i data-icon="share"></i>Share with the group</button></div></footer>
+<dialog id="dayDialog" aria-label="Day itinerary"><button class="close" aria-label="Close itinerary" onclick="this.parentElement.close()">×</button><canvas class="dialogArt" id="dayArt" width="920" height="492"></canvas><div class="dialogBody" id="dayContent"></div></dialog>
+<dialog id="shareDialog" aria-label="Share plan"><button class="close" aria-label="Close sharing" onclick="this.parentElement.close()">×</button>
+<div class="dialogBody"><div class="eyebrow">The group chat</div><h2>Share the weekend.</h2>
+<p id="shareHelp"></p><div id="publicLink"><input id="pageLink" aria-label="Trip website link" readonly onclick="this.select()"><button class="btn" onclick="copyText('pageLink')">Copy website link</button></div>
+<textarea readonly id="summary" aria-label="Trip summary"></textarea>
+<div class="flex" style="flex-wrap:wrap;gap:10px"><button class="btn outline" onclick="copyText('summary')">Copy trip plan</button><button class="btn" id="nativeShare" onclick="nativeShare()">Share</button></div>
+<div id="copied" role="status"></div></div></dialog>
+<script>
+function paint(c,type=0){
+let g=c.getContext('2d'),W=type?460:1440,H=type?246:500,s=321+type
+g.setTransform(c.width/W,0,0,c.height/H,0,0)
+const r=()=> (s=s*16807%2147483647)/2147483647,
+p=(d,f)=>{g.fillStyle=f;g.fill(new Path2D(d))},box=(x,y,w,h,f)=>{g.fillStyle=f;g.fillRect(x,y,w,h)},
+dot=(x,y,a,f)=>{g.fillStyle=f;g.beginPath();g.arc(x,y,a,0,7);g.fill()},
+grad=(x,y,a,b,...cs)=>{let l=g.createLinearGradient(x,y,a,b);cs.forEach((v,i)=>l.addColorStop(i/(cs.length-1),v));return l},
+pine=(x,y,h,f)=>{let b=h*(.09+r()*.084),d='M'+x+' '+(y-h);for(let i=1;i<16;i++){let w=b*(i+2)/17*(.6+r()*.6),t=y-h+i*h*.06;d+='L'+(x-w)+' '+t+'L'+(x-w*.42)+' '+(t-h*.035)}d+='L'+x+' '+(y-h*.12);for(let i=15;i>0;i--){let w=b*(i+2)/17*(.6+r()*.6),t=y-h+i*h*.06;d+='L'+(x+w)+' '+t+'L'+(x+w*.42)+' '+(t-h*.035)}p(d,f);box(x-h*.012,y-h*.29,h*.024,h*.32,f)},
+forest=(a,b,fn,h,f)=>{for(let x=a;x<b;x+=2+r()*h*.09)pine(x,fn(x),h*(.26+r()*.8),f)},
+ridge=(fn,f,w=10,v=8)=>{let d='M0 '+H;for(let x=0;x<=W+w;x+=w)d+='L'+x+' '+(fn(x)+r()*v);p(d+'V'+H+'Z',f)}
+if(!type){
+box(0,0,W,H,grad(0,0,0,345,'#72b9c5','#c3dcd4','#ffdda0'))
+dot(901,149,90,'#ffb347')
+for(let [x,y,w] of [[640,104,186],[790,182,194],[1180,80,214],[565,142,111],[982,47,90]]){
+g.save();g.translate(x,y);g.scale(w/200,w/200);p('M0 0Q20 -5 39 -4Q53 -15 71 -13Q96 -40 137 -13Q160 -13 167 -5L200 0Z','#fff2cc');g.restore()}
+ridge(x=>229+38*Math.sin(x/72)-25*Math.cos(x/23),'#90afb0',11,17)
+ridge(x=>255+24*Math.sin(x/59)+16*Math.sin(x/17),'#6c959f')
+p('M905 316L985 230L1034 167L1054 99Q1060 84 1080 84L1094 79L1114 79Q1179 85 1221 153L1246 195L1264 203L1288 256L1350 307L1310 346L887 350Z','#f9d99f')
+p('M1110 80Q1192 115 1213 212L1243 263L1210 240L1177 170L1143 124L1186 211L1202 285L1086 288L1096 108Z','#e2a975')
+p('M914 310L987 228L1035 165L1054 99L1066 87L1091 84L1109 80L1117 108L1112 115L1124 151L1129 199L1155 257L1205 345L886 356Z','#496879')
+p('M1091 84L1109 81L1119 169L1112 152L1119 208L1099 179L1083 125L1091 225L1070 173L1061 210L1055 112L1067 90Z','#82939a')
+p('M1072 96L1075 180L1067 148ZM1092 99L1104 164L1094 139ZM1111 106L1123 193L1110 152Z','#f5c989')
+p('M1388 326L1326 240L1310 231L1284 192L1252 188L1246 171L1216 177L1192 202L1157 215L1128 262L1088 273L1056 316Z','#c68b67')
+p('M1290 328L1245 245L1247 206L1237 181L1216 184L1199 218L1163 227L1140 276L1043 327Z','#385767')
+p('M440 339L529 116L584 99L620 104L659 153L678 220L703 239L718 272L769 300L815 365Z','#dfa77b')
+p('M424 324L530 118L597 106L626 156L635 232L651 203L688 291L769 332L780 361Z','#416471')
+p('M601 122L612 197L604 181L598 248L586 201L561 142Z','#769091')
+ridge(x=>307-65*Math.cos(x/94)+14*Math.sin(x/21),'#48797b',6,9)
+let a=x=>389-Math.pow((x-867)/60,2)*1.8
+forest(0,W,a,44,'#2f6262');ridge(a,'#2f6262',5,3)
+let b=x=>418-Math.pow((x-900)/58,2)*2
+forest(0,W,b,75,'#184949');ridge(b,'#184949',5,3)
+box(0,414,W,86,'#e9b855')
+for(let i=0;i<800;i++)box(r()*W,414+r()*86,r()*34,1+r()*2,'#996c3255')
+p('M873 415Q1082 424 899 436Q773 443 963 452Q1248 465 963 500H695Q1136 467 884 460Q650 441 873 433Q1020 422 873 415Z','#faf0c8')
+p('M870 434Q741 443 933 454Q1155 464 867 500H688Q1101 471 861 460Q668 441 870 434Z','#78b9b4')
+p('M1440 315Q1280 410 1149 423L1084 431L1278 434L1125 468L1050 500H1440Z','#103f40')
+forest(1145,1450,x=>425-(x-1145)*.17,95,'#103f40')
+for(let [x,y,h] of [[1210,422,161],[1291,430,238],[1387,432,409],[1442,420,300],[1337,468,299],[1174,484,100]])pine(x,y,h,'#0b3636')
+box(0,0,880,500,grad(0,0,880,0,'#fff2ce','#fff2ce','#fff2cef5','#fff1cedd','#ffefc862','#ffeed000'))
+p('M0 397Q246 480 577 448L815 492L746 500H0Z','#668060')
+forest(0,790,x=>459+x*.054,42,'#668060')
+p('M0 426Q304 459 514 460L750 500H0Z','#224e43')
+forest(0,598,x=>455+x*.048,51,'#224e43')
+for(let [x,y,h] of [[10,492,167],[56,491,103],[624,500,85],[657,500,68],[574,500,102]])pine(x,y,h,'#224e43')
+for(let [x,y] of [[741,92],[787,72],[813,95]])p('M'+x+' '+y+'q10 -2 15 4q6 -9 17 -9q-11 4 -16 14q-6 -7 -16 -9','#224349')
+}
+else{
+const deep='#143d38',light='#fff1c6',ink='#213334'
+box(0,0,W,H,grad(0,0,0,180,['','#ed995d','#78c7d6','#b3c67b','#eead91'][type],light))
+dot(type==3?204:314,68,39,light)
+ridge(x=>102+30*Math.sin(x/65)+11*Math.cos(x/16),type==2?'#6f9da9':'#b78265',9,8)
+let line=x=>169+21*Math.sin(x/45)
+forest(0,W,line,75,'#477367');ridge(line,'#477367')
+if(type==1){
+box(0,181,W,70,'#d4a445')
+p('M350 171Q267 182 301 190Q460 214 252 246H0Q409 201 268 194Q222 185 350 171','#f8da95')
+for(let x of [9,50,100,431,382])pine(x,200,90+r()*150,deep)
+p('M104 206L305 206L348 219L126 219Z','#a87849')
+box(130,87,119,9,ink);box(150,75,59,12,'#915233');box(211,71,30,16,deep)
+p('M110 199V112Q110 97 125 97H256L286 144L307 149L319 180V199Z','#d65b2c')
+p('M110 144V113Q110 96 124 96H256L287 144Z',light)
+for(let x of [119,159,199])box(x,106,34,32,deep)
+p('M241 106H252L273 138H241Z',deep)
+box(104,188,222,11,ink);box(110,159,9,15,'#a32d19');box(305,162,9,14,light)
+for(let x of [152,269]){dot(x,195,23,ink);dot(x,195,12,light);dot(x,195,6,'#64726c')}
+}
+if(type==2){
+p('M0 0H150L178 27L191 24L211 61L258 60L281 96L311 85L336 111L371 162L418 206H0Z','#dda673')
+p('M0 0H140L173 36L192 31L204 68L254 68L286 125L334 117L350 173L422 220H0Z','#527382')
+p('M0 0H106L152 88L138 63L151 158L177 102L194 185L285 165L319 208H0Z','#304f5e')
+p('M207 62L245 61Q247 129 276 192L185 198Q213 137 207 62','#c3e6df')
+p('M207 62L225 62L219 154L235 85L233 152L243 120L258 201H185Q214 136 207 62','#fff8dc')
+for(let i=0;i<48;i++)dot(169+r()*142,207-r()*28,r()*22,'#f3f4deaa')
+box(0,207,W,50,'#549f9d')
+for(let i=0;i<75;i++)box(r()*430,207+r()*39,r()*39,1.8,'#ffeec595')
+}
+if(type==3){
+box(0,0,W,H,grad(0,0,0,245,'#395f44','#ffde82ac','#d6a44d'))
+for(let i=0;i<33;i++)box(r()*460,0,2+r()*7,136+r()*60,'#53483344')
+p('M235 167L320 246H135Z','#eac579')
+for(let [x,w,y] of [[173,27,165],[274,30,166],[108,51,193],[337,66,202],[24,85,221],[433,68,220]]){
+g.save();g.translate(x,y);g.scale(w/50,1)
+p('M-43 0L-24 -31L-16 -230H16L23 -45L43 0Z','#663c28')
+p('M-9 0L-11 -226H16L21 -40L37 0L11 -9L5 -63Z','#ad4f2e')
+p('M13 -220L20 -52L32 -7L17 -32Z','#e58c45')
+p('M-28 -10L-14 -144L-14 -52Z','#392d26')
+g.restore()}
+p('M278 0L312 0L120 222L44 226Z','#ffeca532')
+for(let x of [207,231]){dot(x,169,5,ink);box(x-6,175,12,15,x==207?'#da542c':deep);for(let t of [-5,2])box(x+t,190,4,14,ink)}
+}
+if(type==4){
+box(0,197,W,50,'#579893')
+for(let i=0;i<82;i++)box(r()*460,197+r()*50,28*r(),2,'#fada9d90')
+box(93,161,45,48,'#775440');box(311,161,45,48,'#775440')
+box(87,104,278,70,'#a4462c')
+for(let x=90;x<363;x+=8)box(x,109,2,64,'#7a3429')
+p('M63 110L105 68H343L386 110Z','#384747')
+box(74,108,303,5,light);box(70,172,316,9,ink)
+for(let x of [125,196,267]){box(x,123,53,30,light);box(x+3,126,47,24,deep)}
+}
+if(type!=1){for(let x of [6,48,395,451])pine(x,223,111+r()*130,deep)}
+for(let i=0;i<150;i++){let x=r()*460;dot(x,253+r()*24-Math.pow(Math.abs(230-x)/32,2),r()*12,deep)}
+}
+let im=g.getImageData(0,0,c.width,c.height),d=im.data;for(let i=0;i<d.length;i+=4){let z=(r()-.5)*14;for(let j=0;j<3;j++)d[i+j]+=z}g.putImageData(im,0,0)
+}
+const $=id=>document.getElementById(id);
+const icons={share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/>',date:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18m-13 4h2m4 0h2"/>',people:'<circle cx="9" cy="7" r="3.5"/><path d="M2 20v-2a7 5 0 0114 0v2M16 4a3.5 3.5 0 010 7m2 3q4 1 4 6"/>',right:'<path d="M4 12h16m-6-6 6 6-6 6"/>',down:'<path d="M12 4v16m-6-6 6 6 6-6"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.6"/>',info:'<circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v.2"/>',bed:'<path d="M3 5v15m18 0v-9a3 3 0 00-3-3h-6v7M3 15h18M3 18h18"/><circle cx="7.5" cy="10" r="2.3"/>',home:'<path d="M3 11l9-8 9 8v10H3ZM9 21v-8h6v8"/>',list:'<path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3m0-16-3 3M7 17l-3 3"/>'};
+const icon=(id,size=18)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[id]}</svg>`;
+document.querySelectorAll('[data-icon]').forEach(e=>e.outerHTML=icon(e.dataset.icon));
+const params=new URLSearchParams(location.search);
+let nights=params.get('nights')==='2'?2:3,selected=({'river':1,'starlight':2})[params.get('stay')];
+if(!Number.isInteger(selected))selected=0;
+let expanded=false;
+const quotes={};
+const tripDate=()=>`May ${31-nights}–31, 2027`;
+const booking=()=>`check_in=2027-05-${31-nights}&check_out=2027-05-31&adults=11`;
+const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+(q==='Oakhurst'?', CA':', Yosemite National Park, CA'));
+const nps='https://www.nps.gov/yose/planyourvisit/';
+const arrival={art:1,title:'Meet in Wawona',desc:'Road trip, cabin check-in and a big dinner together.',events:[
+['7:30 AM','LA crew hits the road','Five people head north with a breakfast stop. Share the driver and luggage plan the night before.'],
+['9:00 AM','Oakland crew departs','Six people head east in two cars. Both groups should refuel and pick up groceries in Oakhurst before entering the park.','Oakhurst'],
+['3:30 PM','All 11 meet in Wawona','Meet outside Wawona General Store. Take a group photo and share the cabin address with every driver.','Wawona General Store'],
+['4:00 PM','Cabin check-in','Target time only. Follow the host’s instructions and confirm late arrival arrangements before departing. Unload all food and scented items.'],
+['6:30 PM','Taco night & games','Cook together, assign lunch duty and set out tomorrow’s hiking gear. Pack sandwiches and snacks for the Valley.'],
+['9:30 PM','Early night','Set alarms for the early Valley departure.']]};
+const valley={art:2,title:'Yosemite Valley',desc:'Tunnel View, roaring falls and a picnic beneath Half Dome.',events:[
+['5:30 AM','Breakfast & backpacks','Make coffee and take packed lunches, water, layers and rain shells. Confirm road and trail status before driving.'],
+['6:00 AM','Leave Wawona','Drive north on Wawona Road. Aim to park well before 8 AM. If delayed, skip the first viewpoint.'],
+['6:45 AM','Tunnel View','Look for El Capitan, Half Dome and Bridalveil Fall. Stop for 10 minutes only if legal parking is available.','Tunnel View'],
+['7:20 AM','Park once in the Valley','Aim for Yosemite Village Parking. Walk or take the free shuttle for the rest of the day. If parking is unavailable, follow ranger directions and use Wawona as the fallback.','Yosemite Village Parking'],
+['8:00 AM','Lower Yosemite Fall','Walk the easy one-mile loop together. Expect spray near the waterfall and stay off slippery rocks.','Lower Yosemite Fall Trailhead'],
+['9:30 AM','Cook’s Meadow','Take the flat one-mile loop for wide views of Yosemite Falls and Half Dome. This is the group photo stop.','Cooks Meadow Loop'],
+['11:15 AM','Picnic & rest','Eat packed lunches at an open designated picnic area near the Village. Allow extra time for shuttle queues.'],
+['12:30 PM','Choose your afternoon','The moderate group heads to Happy Isles for the Vernal Fall Footbridge. The easy group can visit Mirror Lake or take a leisurely Village break. Stay in groups and agree on a turnaround time.','Happy Isles Trailhead'],
+['3:45 PM','Regroup at the Welcome Center','Meet outside the Yosemite Valley Welcome Center. Take a headcount of all 11 before returning to the cars.','Yosemite Valley Welcome Center'],
+['4:30 PM','Back to Wawona','Allow extra time for outbound traffic. Enjoy a relaxed dinner at the cabin around 7 PM.']]};
+const grove={art:3,title:'Giant sequoias',desc:'Mariposa Grove, ancient trees and a lazy cabin afternoon.',events:[
+['7:00 AM','Breakfast at the cabin','Check Mariposa Grove shuttle hours and closures. Pack a picnic and leave early for the parking area.'],
+['7:40 AM','Mariposa Grove Welcome Plaza','Park near the South Entrance. Take the first convenient free shuttle if operating. The actual 2027 schedule is still to be confirmed.','Mariposa Grove Welcome Plaza'],
+['8:45 AM','Grizzly Giant Loop','Walk 2 miles through the giant sequoias, stopping at the Grizzly Giant and California Tunnel Tree. Allow two hours. The shorter Big Trees Loop is an easy alternative.','Mariposa Grove Trailhead'],
+['11:15 AM','Return shuttle','Allow for a queue. If the shuttle is unavailable, skip the grove and walk the Wawona Meadow Loop instead.'],
+['12:30 PM','Lunch in Wawona','Picnic in a designated area or return to the cabin. Keep food attended and pack away leftovers.'],
+['2:00 PM','A free afternoon','Choose the Wawona Meadow Loop if you still have energy, or spend the afternoon with cards and coffee on the deck.','Wawona Meadow Loop Trailhead'],
+['6:00 PM','The big group dinner','Make pasta, grill if permitted by the host and fire restrictions, and take a final cabin group photo.'],
+['8:30 PM','Games & stargazing','Keep things quiet outside and enjoy the night sky from the property if conditions allow.']]};
+const departure={art:4,title:'One last stroll',desc:'Coffee, the covered bridge and the drive back home.',events:[
+['7:30 AM','Breakfast & pack up','Clear the fridge, collect trash and check every bedroom for forgotten chargers and clothes.'],
+['9:15 AM','Cabin checkout','Follow the host’s checkout requirements. The Redwoods lists a 10 AM checkout, but confirm the chosen rental.'],
+['9:45 AM','Wawona Covered Bridge','Walk through the historic covered bridge and explore the Yosemite History Center grounds if accessible.','Wawona Covered Bridge'],
+['10:45 AM','Head home','Both groups leave through the South Entrance toward Oakhurst. Leave room for holiday traffic and a lunch stop.'],
+['Afternoon','Homeward bound','Aim for late afternoon in Oakland and early evening in Los Angeles. Share arrival updates with the group.']]};
+const shortDeparture={art:3,title:'Sequoias & home',desc:'A short grove walk before heading back to both cities.',events:[
+['6:45 AM','Pack up early','Have breakfast, complete the host’s checkout instructions and load the cars. Keep valuables out of sight.'],
+['7:45 AM','Check out','Head south to the Mariposa Grove Welcome Plaza if the shuttle is running and roads are open.','Mariposa Grove Welcome Plaza'],
+['8:30 AM','Big Trees Loop','Ride the shuttle to the grove and walk the easy 0.3-mile loop together. Allow extra time for both shuttle rides. If service is unavailable or queues are long, visit the Wawona Covered Bridge instead.','Mariposa Grove Trailhead'],
+['10:30 AM','Return to the cars','Regroup, take a headcount, and leave through the South Entrance.'],
+['11:00 AM','Lunch stop & drive home','Both groups continue through Oakhurst before splitting off toward Oakland and LA. Expect holiday delays.']]};
+function itinerary(){
+const days=nights===3?[arrival,valley,grove,departure]:[arrival,valley,shortDeparture];
+return days.map((d,i)=>({...d,date:['Friday, May 28','Saturday, May 29','Sunday, May 30','Monday, May 31'][i+3-nights]}))
+}
+function timeHTML(d){
+return '<div class="timeline">'+d.events.map(e=>`<div class="event"><time>${e[0]}</time><div><b>${e[1]}</b><p>${e[2]}</p>${e[3]?'<a href="'+map(e[3])+'" target="_blank" rel="noopener">Open map ↗</a>':''}</div></div>`).join('')+'</div>'
+}
+function chooseNights(n){
+nights=n;
+$('n3').setAttribute('aria-pressed',n===3);
+$('n2').setAttribute('aria-pressed',n===2);
+$('dates').textContent=tripDate();
+$('footerDates').textContent=tripDate()+' · 11 friends · Oakland + Los Angeles';
+$('intro').textContent=n===3?'Four days, three nights and two full days in the park.':'Three days, two nights and one full day in the Valley.';
+$('days').className='cards'+(n===2?' three':'');
+$('days').innerHTML=itinerary().map((d,i)=>`<button class="day" onclick="showDay(${i})" aria-label="View ${d.date} itinerary"><canvas width="690" height="369" id="scene${i}" aria-hidden="true"></canvas><span class="badge">DAY 0${i+1}</span><div class="dayInfo"><div class="kicker">${d.date.replace(',',' ·')}</div><h3>${d.title}</h3><p>${d.desc}</p><div class="cardfoot flex">View schedule <span class="round">${icon('right',16)}</span></div></div></button>`).join('');
+itinerary().forEach((d,i)=>paint($('scene'+i),d.art));
+$('recommend').innerHTML=n===3?'<strong>Our recommendation is Friday through Monday.</strong> The extra night gives us a full waterfall day and a separate sequoia day. It also leaves room for a slow afternoon at the cabin.':'<strong>Saturday through Monday works for a shorter getaway.</strong> We keep the full Valley day and move the sequoias to checkout morning. Confirm that the Airbnb accepts a two-night holiday stay.';
+renderAll();renderCabins();
+}
+function renderAll(){
+$('viewAll').innerHTML=icon('list',17)+(expanded?'Hide full schedule':'See all days together');
+$('viewAll').setAttribute('aria-expanded',expanded);
+$('full').innerHTML=expanded?itinerary().map((d,i)=>`<div class="fullDay"><div class="kicker">Day ${i+1} · ${d.date}</div><h3>${d.title}</h3>${timeHTML(d)}</div>`).join(''):'';
+}
+function toggleAll(){expanded=!expanded;renderAll()}
+function showDay(i){
+let d=itinerary()[i];paint($('dayArt'),d.art);
+$('dayContent').innerHTML=`<div class="kicker">Day ${i+1} · ${d.date}</div><h2>${d.title}</h2>${timeHTML(d)}<div class="dialogBottom flex">${i>0?'<button class="btn outline" onclick="showDay('+(i-1)+')">← Previous day</button>':'<span></span>'}${i<nights?'<button class="btn" onclick="showDay('+(i+1)+')">Next day →</button>':'<button class="btn" onclick="this.closest(\'dialog\').close()">Done</button>'}</div>`;
+if(!$('dayDialog').open)$('dayDialog').showModal();
+$('dayDialog').scrollTop=0;
+}
+const hikes=[
+['Lower Yosemite Fall','Yosemite Valley','Easy','1 mi','50 ft','30–60 min','A short loop to the base of the falls. Bring a rain shell for the spring spray.','lowerfalltrail.htm','<path d="M2 47V5H26L32 17H48L65 47Z" fill="#91ab9b"/><path d="M28 12H40L46 44H22Q31 35 28 12" fill="#e9efdd"/><path d="M5 45Q29 38 61 46" stroke="#94d5d1" stroke-width="5" fill="none"/>'],
+['Cook’s Meadow','Yosemite Valley','Easy','1 mi','Flat','30–60 min','Open views of Half Dome and Yosemite Falls. Our favorite spot for a photo of all 11.','cooksmeadowtrail.htm','<circle cx="45" cy="13" r="10" fill="#f2bc71"/><path d="M0 40 15 13 27 33 37 19 60 40" fill="#9bb6a2"/><path d="M0 45Q28 26 65 42V50H0" fill="#d7bc65"/>'],
+['Vernal Fall Footbridge','Happy Isles','Moderate','1.6 mi','400 ft','1–1.5 hr','A steep paved climb to the footbridge. Turn around here to avoid the wet granite steps above.','vernalnevadatrail.htm','<path d="M0 48 17 19 24 36 41 4 65 48" fill="#82a492"/><path d="M5 44Q23 26 34 39T60 24" stroke="#f6d599" stroke-width="4" fill="none" stroke-dasharray="4 4"/>'],
+['Grizzly Giant Loop','Mariposa Grove','Moderate','2 mi','300 ft','1.5–2 hr','Ancient sequoias and the California Tunnel Tree. Plan around the seasonal grove shuttle.','wawonahikes.htm','<path d="M10 49 15 6H22L25 49M34 49 40 0H49L57 49" fill="#d88b53"/><path d="M7 12 18 0 30 12M30 9 46 0 60 9" fill="#9eb781"/>'],
+['Mirror Lake','Yosemite Valley','Easy','2 mi','100 ft','1 hr','An out-and-back walk to the seasonal lake beneath Half Dome. This is the shorter lake route.','mirrorlaketrail.htm','<path d="M0 29 16 8 27 20 38 4Q50 4 64 30" fill="#aec2b2"/><path d="M0 32H64L42 46 27 36 16 44Z" fill="#86c0bc"/><path d="M12 38H52" stroke="#d7e8d8"/>'],
+['Wawona Meadow','Wawona','Easy','3.5 mi','Mostly flat','2–3 hr','A quieter forest and meadow loop near the cabin. The unpaved terrain can be uneven.','wawonahikes.htm','<circle cx="31" cy="19" r="13" fill="#e3ba76"/><path d="M0 42Q31 22 64 40V49H0" fill="#94ab69"/><path d="M6 35 15 6 24 35M41 37 50 12 59 37" fill="#bed0a0"/>']
+];
+function filterHikes(level,button){
+if(button)button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===button));
+$('hikeGrid').innerHTML=hikes.filter(h=>level==='All'||h[2]===level).map(h=>`<article class="hike">
+<div class="flex"><svg width="64" height="49" viewBox="0 0 65 50" aria-hidden="true">${h[8]}</svg><span class="pill ${h[2]==='Moderate'?'mod':''}">${h[2]}</span></div>
+<div class="area">${h[1]}</div><h3>${h[0]}</h3><p>${h[6]}</p>
+<div class="metrics"><div><b>${h[3]}</b><small>Distance</small></div><div><b>${h[4]}</b><small>Gain</small></div><div><b>${h[5]}</b><small>Trail time</small></div></div>
+<a href="${nps+h[7]}" target="_blank" rel="noopener">Official trail guide ↗</a></article>`).join('')
+}
+const cabins=[
+{name:'Yosemite Mountain Lodge',key:'mountain',id:'21222865',tag:'Best for separate beds',guests:'16+',rooms:5,beds:16,desc:'Our first choice for 11 friends. A large deck, fireplace and plenty of sleeping spaces. Two downstairs suites have a separate entrance.'},
+{name:'River Lodge',key:'river',id:'21222616',tag:'Best river views',guests:'12',rooms:5,beds:8,desc:'Picture windows and a deck overlooking the South Fork of the Merced River. A good choice if at least three pairs are happy to share beds.'},
+{name:'Starlight Lodge',key:'starlight',id:'31389852',tag:'Best for relaxing',guests:'14',rooms:4,beds:7,desc:'A hot tub, wood-burning fireplace and spacious deck. Four bathrooms are helpful for a big group. Plan for more bed sharing.'}
+];
+function cabinArt(i){
+let sky=['#c0d7d0','#9dc6cd','#e7ab82'][i],wall=['#a65e37','#855335','#bc6740'][i],roof=['#2a5145','#414a48','#644638'][i];
+let tree=(x,y,h,f)=>`<g transform="translate(${x} ${y}) scale(${h/100})"><path d="M0 0V-83" stroke="${f}" stroke-width="4"/><path d="M0-100L-14-63H-8L-20-38H-12L-28-9H28L12-38H20L8-63H14Z" fill="${f}"/></g>`;
+return `<svg viewBox="0 0 400 175" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="400" height="175" fill="${sky}"/><circle cx="${i==1?96:306}" cy="49" r="32" fill="#ffdf99"/>
+<path d="M0 80 48 39 70 55 132 17 184 72 216 44 264 70 318 33 400 91V175H0Z" fill="#6e8d7e"/>
+${Array.from({length:23},(_,j)=>tree(j*19,147,65+(j*31%71),'#3b6552')).join('')}
+<path d="M0 128Q150 111 400 135V175H0Z" fill="${i===1?'#75aaa2':'#91a260'}"/>
+<g transform="translate(${i===1?24:i===2?-15:0} 0)">
+<rect x="110" y="83" width="187" height="64" fill="${wall}"/>
+<rect x="239" y="41" width="17" height="48" fill="#73533e"/>
+<path d="M91 89 145 38H263L315 89Z" fill="${roof}"/>
+<path d="M96 90 145 38 194 90Z" fill="#cb8755"/>
+<path d="M90 90 145 35 199 90" stroke="#f5d7a6" stroke-width="5" fill="none"/>
+${Array.from({length:7},(_,j)=>'<path d="M110 '+(92+j*8)+'H297" stroke="#402d21" stroke-opacity=".22" stroke-width="2"/>').join('')}
+<rect x="134" y="61" width="21" height="19" fill="#ffe1a1" stroke="${roof}" stroke-width="3"/>
+<rect x="136" y="103" width="23" height="44" fill="#443c2f"/>
+${[184,223,262].map(x=>'<rect x="'+x+'" y="100" width="25" height="25" fill="#ffda91" stroke="'+roof+'" stroke-width="4"/><path d="M'+(x+12)+' 100v25M'+x+' 112h25" stroke="'+roof+'" stroke-width="2"/>').join('')}
+<path d="M102 147H307M175 133H303" stroke="#5d402d" stroke-width="5"/>
+${[178,203,228,253,278,303].map(x=>'<path d="M'+x+' 130V150" stroke="#5d402d" stroke-width="3"/>').join('')}</g>
+${tree(28,172,162,'#183e35')}${tree(68,170,112,'#235046')}${tree(364,172,157,'#183e35')}${tree(395,170,119,'#2d5446')}
+${i===1?'<path d="M20 157h114m42 9h120m-8-9h60" stroke="#e2e6c6" stroke-width="2"/>':'<path d="M123 175 146 148H171L219 175" fill="#d8bb84"/>'}</svg>`
+}
+const cabinURL=i=>'https://www.airbnb.com/rooms/'+cabins[i].id+'?'+booking();
+function renderCabins(){
+$('cabins').innerHTML=cabins.map((c,i)=>`<article class="stay ${selected===i?'selected':''}">
+<div class="stayArt">${cabinArt(i)}<span class="badge">${c.tag}</span></div>
+<div class="stayBody"><h3>${c.name}</h3><div class="stayStats"><span>${icon('people',16)}${c.guests} guests</span><span>${icon('home',16)}${c.rooms} rooms</span><span>${icon('bed',16)}${c.beds} beds</span></div><p>${c.desc}</p>
+<a href="${cabinURL(i)}" target="_blank" rel="noopener" class="btn">Check Airbnb ↗</a>
+<button class="pick" aria-pressed="${selected===i}" onclick="pickCabin(${i})">${selected===i?'✓ Selected for our plan':'Select this cabin'}</button></div></article>`).join('');
+$('moreAir').href='https://www.airbnb.com/s/Wawona--California--United-States/homes?'+booking()+'&room_types%5B%5D=Entire%20home%2Fapt';
+$('selectedName').textContent=cabins[selected].name+' · '+nights+' nights';
+$('total').value=quotes[nights+'-'+selected]||'';calculate();
+}
+function pickCabin(i){selected=i;renderCabins()}
+function cash(x){return x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2})}
+function calculate(){
+let v=Number($('total').value);
+if(!Number.isFinite(v)||v<=0)v=0;
+quotes[nights+'-'+selected]=v;
+$('each').textContent=v?cash(v/11):'—';
+$('nightly').textContent=v?'Each · '+cash(v/11/nights)+' per person per night':'Per person · 11 ways';
+}
+const tasks=[
+'Confirm all 11 travelers and choose two or three nights.',
+'Book one cabin after checking the total, cancellation policy, bed layout and parking.',
+'Check the 2027 park entry rules and applicable passes for every car.',
+'Assign drivers and confirm luggage space for the Oakland and LA crews.',
+'Download offline maps, cabin directions and the group meeting point.',
+'Pack sturdy shoes, light rain jackets, layers, sunscreen and water bottles.',
+'Assign groceries and meals. Remove food and scented items from cars overnight.',
+'Check trail closures, weather, road conditions and shuttle service before leaving.'
+];
+$('checks').innerHTML=tasks.map((t,i)=>`<label><input type="checkbox" id="task${i}" onchange="progress()"><span>${t}</span></label>`).join('');
+const checkKey='yosemite2027-checklist';
+try{let state=JSON.parse(localStorage.getItem(checkKey)||'[]');tasks.forEach((_,i)=>$('task'+i).checked=state[i]===true)}catch{}
+function progress(){
+const checked=tasks.map((_,i)=>$('task'+i).checked);
+let count=checked.filter(Boolean).length;
+$('bar').style.width=(100*count/tasks.length)+'%';
+$('count').textContent=count+' of '+tasks.length+' ready';
+try{localStorage.setItem(checkKey,JSON.stringify(checked))}catch{}
+}
+$('sources').innerHTML=Object.entries({reservations:'Entry reservations',fees:'Fees & passes',conditions:'Road & trail conditions',traffic:'Holiday traffic',mg:'Grove shuttle',bears:'Bear safety'}).map(([k,v])=>'<a target="_blank" rel="noopener" href="'+nps+k+'.htm">'+v+' ↗</a>').join('');
+function siteLink(){
+if(!/^https?:$/.test(location.protocol))return '';
+const url=new URL(location.href);url.search='';url.hash='';
+url.searchParams.set('nights',nights);url.searchParams.set('stay',cabins[selected].key);return url.href;
+}
+function sharePlan(){
+const url=siteLink();
+$('publicLink').hidden=!url;
+$('pageLink').value=url;
+$('shareHelp').textContent=url?'The link opens with these dates and this cabin. Prices and checklist progress stay on your device.':'This is a local copy. After publishing on GitHub Pages, open the site there to share a web link. You can copy the trip plan below now.';
+$('summary').value=`🏔 YOSEMITE 2027
+Memorial Day weekend · ${tripDate()}
+11 friends · ${nights} nights
+${url?'\nInteractive itinerary\n'+url+'\n':''}
+🚗 Oakland (6) — leave 9 AM
+🚙 LA (5) — leave 7:30 AM
+Meet 3:30 PM at Wawona General Store.
+${map('Wawona General Store')}
+
+${itinerary().map((d,i)=>'DAY '+(i+1)+' · '+d.date+'\n'+d.title+' — '+d.desc).join('\n\n')}
+
+🏡 Proposed stay
+${cabins[selected].name}
+${cabins[selected].rooms} bedrooms · ${cabins[selected].beds} beds
+${cabinURL(selected)}
+Price and availability still to confirm.
+
+Let's agree on dates, cabin and who’s driving before booking. Check 2027 entry rules and trail conditions.
+${nps}reservations.htm`;
+$('copied').textContent='';$('nativeShare').hidden=!navigator.share;$('shareDialog').showModal();
+}
+async function copyText(id){
+let t=$(id);
+try{await navigator.clipboard.writeText(t.value);$('copied').textContent='Copied! Ready for the group chat.'}
+catch(e){t.focus();t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}$('copied').textContent=ok?'Copied! Ready for the group chat.':'Text selected. Use Copy from your device’s menu.'}
+}
+async function nativeShare(){
+const url=siteLink();
+try{await navigator.share(url?{title:'Yosemite 2027',text:'Yosemite · '+tripDate()+' · '+cabins[selected].name,url}:{title:'Yosemite 2027',text:$('summary').value})}
+catch(e){if(e.name!=='AbortError')await copyText(url?'pageLink':'summary')}
+}
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){let b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()}}));
+let oldExpanded=false;
+window.addEventListener('beforeprint',()=>{oldExpanded=expanded;expanded=true;renderAll()});
+window.addEventListener('afterprint',()=>{expanded=oldExpanded;renderAll()});
+filterHikes('All');chooseNights(nights);progress();paint($('landscape'));
+</script></body></html>
