@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#193f35">
-<meta name="description" content="A Memorial Day weekend in Yosemite. Explore a two- or three-night itinerary, hikes, Wawona cabins and driving plans for 11 friends.">
+<meta name="description" content="A Memorial Day weekend in Yosemite. Explore our May 28–31 itinerary, hikes, Oakhurst home base and driving plans for 11 friends.">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>Yosemite 2027 — Our Memorial Day Weekend</title>
@@ -180,12 +180,13 @@ footer .flex{flex-wrap:wrap}.dialogBody{padding:23px}.event{grid-template-column
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media print{header,.hero .btn,.segment,.allbar,.pick,.checks input,footer .btn,dialog{display:none!important}.hero{height:280px}.hero h1{font-size:90px}.hero canvas{width:100%;height:100%}section{padding:25px 0}.day,.fullDay,.stay,.hike,.route{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media(min-width:761px){#cabins{display:grid;grid-template-columns:36% 1fr}#cabins .stayArt{height:100%;min-height:190px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a href="#top" class="brand"><svg width="43" height="43" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25" fill="#1b4638"/><circle cx="32" cy="17" r="7" fill="#f3b36b"/><path d="M5 35 20 13 28 25 34 19 47 35Z" fill="#f6e9c4"/><path d="M7 35 20 20 17 29 22 26 28 35M26 35 34 25 32 33 37 30 44 35" fill="#5c816a"/><path d="M10 38Q20 34 28 38T43 38M16 42Q23 39 34 42" fill="none" stroke="#f7dfac" stroke-width="1.5"/></svg>Weekend Club</a>
-<nav><a href="#itinerary">Itinerary</a><a href="#hikes">Hikes</a><a href="#stays">Stays</a><a href="#travel">Getting there</a></nav>
+<nav><a href="#itinerary">Itinerary</a><a href="#hikes">Hikes</a><a href="#stays">Our stay</a><a href="#travel">Getting there</a></nav>
 <button class="btn small" onclick="sharePlan()"><i data-icon="share"></i>Share plan</button>
 </div></header>
 <main id="top">
@@ -196,10 +197,10 @@ footer .flex{flex-wrap:wrap}.dialogBody{padding:23px}.event{grid-template-column
 <div class="meta"><span><i data-icon="date"></i><span id="dates">May 28–31, 2027</span></span><i class="divider"></i><span><i data-icon="people"></i>11 friends</span></div>
 <a href="#itinerary" class="btn">Explore the itinerary <i data-icon="down"></i></a></div>
 <div class="heroLabel"><i data-icon="pin"></i> YOSEMITE NATIONAL PARK, CA</div></div>
-<noscript>Enable JavaScript to view the interactive itinerary, hikes and cabin options.</noscript>
+<noscript>Enable JavaScript to view the interactive itinerary, hikes and home base.</noscript>
 <section id="itinerary" class="wrap">
 <div class="flex topline"><div><h2>The itinerary</h2><p id="intro"></p></div>
-<div class="segment" role="group" aria-label="Trip duration"><button id="n3" aria-pressed="true" onclick="chooseNights(3)">3 nights</button><button id="n2" aria-pressed="false" onclick="chooseNights(2)">2 nights</button></div></div>
+<a class="btn outline small" href="#stays"><i data-icon="home"></i> Quiet Ember · Oakhurst</a></div>
 <div class="cards" id="days"></div>
 <div class="allbar flex"><small>Tap a day for times, stops and directions. All times are Pacific.</small><button id="viewAll" onclick="toggleAll()"></button></div>
 <div id="full"></div>
@@ -211,15 +212,20 @@ footer .flex{flex-wrap:wrap}.dialogBody{padding:23px}.event{grid-template-column
 <div class="grid" id="hikeGrid"></div>
 <div class="greenNote"><i data-icon="info"></i><div>Distances are for the listed trail or loop, excluding walks to shuttle stops. Spring runoff can be powerful. Stay on marked trails, keep away from swift water and wet granite, and check <a target="_blank" rel="noopener" href="https://www.nps.gov/yose/planyourvisit/conditions.htm">current trail conditions</a> before leaving.</div></div></div></section>
 <section id="stays" class="wrap">
-<div class="eyebrow">03 &nbsp; / &nbsp; Home base</div><h2>One cabin for all 11</h2>
-<p>Our pick is Wawona, inside Yosemite's south entrance. It's close to Mariposa Grove and roughly an hour from Yosemite Valley in good traffic.</p>
-<div class="grid" id="cabins"></div>
+<div class="eyebrow">03 &nbsp; / &nbsp; Home base · Oakhurst, CA</div><h2>Quiet Ember</h2>
+<p>Friday, May 28 to Monday, May 31 · Three nights outside Yosemite’s South Entrance.</p>
+<div id="cabins" class="stay"><div class="stayArt" id="houseArt" aria-hidden="true"></div>
+<div class="stayBody"><h3>One home for all 11</h3>
+<div class="stayStats"><span><i data-icon="people"></i>12 guests max</span><span><i data-icon="home"></i>3 bedrooms</span><span><i data-icon="bed"></i>5 beds</span><span>3 bathrooms</span></div>
+<p>Two game rooms give us space for a board game tournament after the hikes. Bring a favorite game for Friday night.</p>
+<small>Illustration inspired by the listing. Get the exact address and check-in details from the group chat.</small></div></div>
+
 <div class="calculator">
-<div><h3>Split the cabin</h3><p id="selectedName"></p><p>Enter Airbnb's full price including taxes and fees.</p></div>
+<div><h3>Split the stay</h3><p id="selectedName"></p><p>Enter Airbnb's full price including taxes and fees.</p></div>
 <div><label for="total">Total for the entire stay</label><div class="money">$<input id="total" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Enter total" oninput="calculate()"></div></div>
 <div aria-live="polite"><div id="each">—</div><small id="nightly">Per person · 11 ways</small></div></div>
-<div class="note"><i data-icon="info"></i><div><strong>Before booking</strong><br>These Airbnb listings advertise enough capacity. Live holiday availability, rates and minimum stays are unverified. Check the date-specific links for 11 adults, confirm parking for three cars, and agree on bed sharing. Cabin artwork is illustrative. Nothing has been booked.</div></div>
-<div style="margin-top:22px"><a id="moreAir" class="link" target="_blank" rel="noopener">See more Wawona Airbnbs for 11 ↗</a></div></section>
+<div class="note"><i data-icon="info"></i><div><strong>Where will everyone sleep?</strong> The listing allows 12 guests but shows five beds. Confirm the bed sizes and extra sleeping spots for 11, plus parking for three cars, with the host.</div></div></section>
+
 <section id="travel"><div class="wrap travelGrid">
 <div class="routeArt"><svg viewBox="0 0 520 480" role="img" aria-label="Schematic routes from Oakland and Los Angeles through Oakhurst to Wawona and Yosemite Valley">
 <defs>
@@ -237,25 +243,25 @@ footer .flex{flex-wrap:wrap}.dialogBody{padding:23px}.event{grid-template-column
 <path d="M333 410Q315 379 324 333T311 268Q306 237 344 211" stroke="#377a8a" stroke-width="5" stroke-dasharray="9 8"/>
 <path d="M344 211Q360 198 351 175T365 141Q391 119 379 91T396 60" stroke="#214f40" stroke-width="4"/></g>
 <g stroke="#fff9e7" stroke-width="4"><circle cx="107" cy="127" r="10" fill="#c35c35"/><circle cx="333" cy="410" r="10" fill="#377a8a"/><circle cx="344" cy="211" r="7" fill="#214f40"/><circle cx="396" cy="60" r="8" fill="#214f40"/></g>
-<g transform="translate(365 141)"><circle r="22" fill="#214f40" stroke="#fff9e7" stroke-width="4"/><path d="M-12 0 0-11 12 0V11H-12Z" fill="#f9e9ba"/><path d="M-14 0 0-13 14 0" fill="none" stroke="#d56b3c" stroke-width="4"/><rect x="-3" y="3" width="6" height="8" fill="#214f40"/></g>
-<g font-family="Georgia,serif" font-size="22" fill="#183e35" font-weight="bold"><text x="62" y="99">Oakland</text><text x="258" y="445">Los Angeles</text><text x="248" y="140">Wawona</text><text x="210" y="57">Yosemite Valley</text></g>
-<g font-family="Arial,sans-serif" font-size="13" fill="#395744"><text x="124" y="126" fill="#a5482c" font-weight="bold">6 FRIENDS</text><text x="348" y="408" fill="#276574" font-weight="bold">5 FRIENDS</text><text x="362" y="218">Oakhurst</text><text x="187" y="177">CA-99</text><text x="340" y="318">CA-99</text><text x="369" y="186">CA-41</text><text x="255" y="156" font-size="10" letter-spacing="1.4">MEET HERE</text><text x="15" y="463" font-size="11">SCHEMATIC · NOT TO SCALE</text></g>
+<g transform="translate(344 211)"><circle r="22" fill="#214f40" stroke="#fff9e7" stroke-width="4"/><path d="M-12 0 0-11 12 0V11H-12Z" fill="#f9e9ba"/><path d="M-14 0 0-13 14 0" fill="none" stroke="#d56b3c" stroke-width="4"/><rect x="-3" y="3" width="6" height="8" fill="#214f40"/></g>
+<g font-family="Georgia,serif" font-size="22" fill="#183e35" font-weight="bold"><text x="62" y="99">Oakland</text><text x="258" y="445">Los Angeles</text><text x="375" y="212">Oakhurst</text><text x="210" y="57">Yosemite Valley</text></g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#395744"><text x="124" y="126" fill="#a5482c" font-weight="bold">6 FRIENDS</text><text x="348" y="408" fill="#276574" font-weight="bold">5 FRIENDS</text><text x="375" y="143">Wawona</text><text x="187" y="177">CA-99</text><text x="340" y="318">CA-99</text><text x="371" y="177">CA-41</text><text x="376" y="230" font-size="10" letter-spacing="1.4">MEET HERE</text><text x="15" y="463" font-size="11">SCHEMATIC · NOT TO SCALE</text></g>
 <g transform="translate(444 50)"><path d="M-25 20L-5-14L9 6L19-5L34 20Z" fill="#617b69"/><path d="M-14 1L-5-14L5 0L-4-3Z" fill="#fff9e5"/></g>
 </svg></div>
 <div class="travelText"><div class="eyebrow">04 &nbsp; / &nbsp; The road trip</div><h2>Two cities.<br>One destination.</h2>
-<p>Everyone meets inside Yosemite. Suggested departure times include room for stops and holiday traffic.</p>
+<p>Everyone meets in Oakhurst on Friday. Suggested departure times include room for stops and holiday traffic.</p>
 <div class="route"><div class="flex"><h3>Oakland · 6 people</h3><span class="time">Leave 9:00 AM</span></div>
-<p>Two cars, three friends each. Take I-580 toward the Central Valley, then CA-99 through Madera and continue through Oakhurst to CA-41. Allow 5–7 hours with stops and holiday delays.</p>
-<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Oakland%2C+CA&amp;destination=Wawona+Store%2C+Yosemite&amp;waypoints=Oakhurst%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open Oakland route ↗</a></div>
+<p>Two cars, three friends each. Take I-580 toward the Central Valley, then CA-99 through Madera and continue to Oakhurst. Allow 4–6 hours with stops and holiday delays.</p>
+<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Oakland%2C+CA&amp;destination=Oakhurst%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open Oakland route ↗</a></div>
 <div class="route"><div class="flex"><h3>Los Angeles · 5 people</h3><span class="time">Leave 7:30 AM</span></div>
-<p>One roomy SUV or minivan if everyone and their luggage fit. Take I-5 north, then CA-99 toward Fresno and CA-41 through Oakhurst. Allow 6–8 hours with stops and holiday delays.</p>
-<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Los+Angeles%2C+CA&amp;destination=Wawona+Store%2C+Yosemite&amp;waypoints=Fresno%2C+CA%7COakhurst%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open LA route ↗</a></div>
-<div class="meet"><b><i data-icon="pin"></i> 3:30 PM · Wawona General Store</b><br>Meet outside the store near the History Center. If anyone is delayed, continue to the confirmed cabin check-in point and regroup there. Save the address offline.<br><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Wawona+General+Store+Yosemite" target="_blank" rel="noopener">View meeting point ↗</a></div></div></div></section>
+<p>One roomy SUV or minivan if everyone and their luggage fit. Take I-5 north, then CA-99 toward Fresno and CA-41 to Oakhurst. Allow 5–7 hours with stops and holiday delays.</p>
+<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Los+Angeles%2C+CA&amp;destination=Oakhurst%2C+CA&amp;waypoints=Fresno%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Open LA route ↗</a></div>
+<div class="meet"><b><i data-icon="pin"></i> Friday · 3 PM in Oakhurst</b><br>Use the group chat to pick a grocery stop and share arrival times. The route links go to town. Use the private house pin for the last stretch once check-in opens.<br><a class="link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Oakhurst%2C+CA&amp;destination=Yosemite+Village+Parking&amp;waypoints=Fish+Camp%2C+CA&amp;travelmode=driving" target="_blank" rel="noopener">Saturday drive to Yosemite Valley ↗</a></div></div></div></section>
 <section class="wrap" id="checklist"><div class="flex"><h2>Before we go</h2><span id="count">0 of 8 ready</span></div>
 <div class="progress"><div id="bar"></div></div><div class="checks" id="checks"></div>
 <div class="note"><i data-icon="info"></i><div><strong>2027 park rules still need confirmation.</strong> Check the 2027 policy before committing to travel. The 2026 standard private vehicle fee was $35, or $105 for three cars before applicable passes or nonresident fees. Recheck for 2027.</div></div>
 <div class="sources" id="sources"></div>
-<p class="smallprint">Trip planning references include the National Park Service, Airbnb listing descriptions and The Redwoods in Yosemite. Driving windows are planning estimates. Check dates and trails again before the trip. Checklist progress stays on this device.</p></section>
+<p class="smallprint">Trip planning references include the National Park Service and the Quiet Ember Airbnb listing. Driving windows are planning estimates. Check dates and trails again before the trip. Checklist progress stays on this device.</p></section>
 </main>
 <footer><div class="wrap flex"><div><h3>See you in the mountains.</h3><p id="footerDates"></p></div><button class="btn" onclick="sharePlan()"><i data-icon="share"></i>Share with the group</button></div></footer>
 <dialog id="dayDialog" aria-label="Day itinerary"><button class="close" aria-label="Close itinerary" onclick="this.parentElement.close()">×</button><canvas class="dialogArt" id="dayArt" width="920" height="492"></canvas><div class="dialogBody" id="dayContent"></div></dialog>
@@ -358,14 +364,15 @@ p('M278 0L312 0L120 222L44 226Z','#ffeca532')
 for(let x of [207,231]){dot(x,169,5,ink);box(x-6,175,12,15,x==207?'#da542c':deep);for(let t of [-5,2])box(x+t,190,4,14,ink)}
 }
 if(type==4){
-box(0,197,W,50,'#579893')
-for(let i=0;i<82;i++)box(r()*460,197+r()*50,28*r(),2,'#fada9d90')
-box(93,161,45,48,'#775440');box(311,161,45,48,'#775440')
-box(87,104,278,70,'#a4462c')
-for(let x=90;x<363;x+=8)box(x,109,2,64,'#7a3429')
-p('M63 110L105 68H343L386 110Z','#384747')
-box(74,108,303,5,light);box(70,172,316,9,ink)
-for(let x of [125,196,267]){box(x,123,53,30,light);box(x+3,126,47,24,deep)}
+box(0,196,460,60,'#b4764e')
+for(let y of [203,222,242])box(0,y,460,2,'#744636')
+for(let x of [165,265]){
+dot(x+39,165,32,ink);dot(x+39,165,21,'#477367')
+p('M'+(x-43)+' 133h86v42q0 34 -43 34t-43 -34Z',x==165?'#c74e2c':'#f2c472')
+dot(x,159,10,light)
+for(let off of [-9,8])p('M'+(x+off)+' 124q-18 -13 -4 -26t0 -24q21 10 6 26t-2 24',light)
+}
+
 }
 if(type!=1){for(let x of [6,48,395,451])pine(x,223,111+r()*130,deep)}
 for(let i=0;i<150;i++){let x=r()*460;dot(x,253+r()*24-Math.pow(Math.abs(230-x)/32,2),r()*12,deep)}
@@ -376,72 +383,64 @@ const $=id=>document.getElementById(id);
 const icons={share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/>',date:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18m-13 4h2m4 0h2"/>',people:'<circle cx="9" cy="7" r="3.5"/><path d="M2 20v-2a7 5 0 0114 0v2M16 4a3.5 3.5 0 010 7m2 3q4 1 4 6"/>',right:'<path d="M4 12h16m-6-6 6 6-6 6"/>',down:'<path d="M12 4v16m-6-6 6 6 6-6"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.6"/>',info:'<circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v.2"/>',bed:'<path d="M3 5v15m18 0v-9a3 3 0 00-3-3h-6v7M3 15h18M3 18h18"/><circle cx="7.5" cy="10" r="2.3"/>',home:'<path d="M3 11l9-8 9 8v10H3ZM9 21v-8h6v8"/>',list:'<path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3m0-16-3 3M7 17l-3 3"/>'};
 const icon=(id,size=18)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[id]}</svg>`;
 document.querySelectorAll('[data-icon]').forEach(e=>e.outerHTML=icon(e.dataset.icon));
-const params=new URLSearchParams(location.search);
-let nights=params.get('nights')==='2'?2:3,selected=({'river':1,'starlight':2})[params.get('stay')];
-if(!Number.isInteger(selected))selected=0;
+const nights=3;
 let expanded=false;
-const quotes={};
-const tripDate=()=>`May ${31-nights}–31, 2027`;
-const booking=()=>`check_in=2027-05-${31-nights}&check_out=2027-05-31&adults=11`;
+const tripDate=()=>'May 28–31, 2027';
+
 const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+(q==='Oakhurst'?', CA':', Yosemite National Park, CA'));
 const nps='https://www.nps.gov/yose/planyourvisit/';
-const arrival={art:1,title:'Meet in Wawona',desc:'Road trip, cabin check-in and a big dinner together.',events:[
+const arrival={art:1,title:'Meet in Oakhurst',desc:'Road trip, groceries and a big dinner together.',events:[
 ['7:30 AM','LA crew hits the road','Five people head north with a breakfast stop. Share the driver and luggage plan the night before.'],
-['9:00 AM','Oakland crew departs','Six people head east in two cars. Both groups should refuel and pick up groceries in Oakhurst before entering the park.','Oakhurst'],
-['3:30 PM','All 11 meet in Wawona','Meet outside Wawona General Store. Take a group photo and share the cabin address with every driver.','Wawona General Store'],
-['4:00 PM','Cabin check-in','Target time only. Follow the host’s instructions and confirm late arrival arrangements before departing. Unload all food and scented items.'],
+['9:00 AM','Oakland crew departs','Six people head east in two cars. Send the other drivers your ETA before leaving.','Oakhurst'],
+['3:00 PM','Meet in Oakhurst','Pick a grocery stop in the group chat. Refuel, buy dinner supplies and grab breakfast for Saturday’s early start.','Oakhurst'],
+['4:00 PM','Settle into Quiet Ember','Tentative arrival. Follow the host’s confirmed check-in time. Assign sleeping spots, put away groceries and pick a game for tonight.'],
+
 ['6:30 PM','Taco night & games','Cook together, assign lunch duty and set out tomorrow’s hiking gear. Pack sandwiches and snacks for the Valley.'],
-['9:30 PM','Early night','Set alarms for the early Valley departure.']]};
+['9:00 PM','Early night','Set alarms for the early Valley departure.']]};
 const valley={art:2,title:'Yosemite Valley',desc:'Tunnel View, roaring falls and a picnic beneath Half Dome.',events:[
-['5:30 AM','Breakfast & backpacks','Make coffee and take packed lunches, water, layers and rain shells. Confirm road and trail status before driving.'],
-['6:00 AM','Leave Wawona','Drive north on Wawona Road. Aim to park well before 8 AM. If delayed, skip the first viewpoint.'],
+['4:45 AM','Breakfast & backpacks','Make coffee and take packed lunches, water, layers and rain shells. Confirm road and trail status before driving.'],
+['5:15 AM','Leave Oakhurst','Follow CA-41 through Fish Camp to the South Entrance, then Wawona Road. Allow about 90 minutes of driving plus possible gate delays. Skip Tunnel View if running late.','Yosemite South Entrance'],
 ['6:45 AM','Tunnel View','Look for El Capitan, Half Dome and Bridalveil Fall. Stop for 10 minutes only if legal parking is available.','Tunnel View'],
-['7:20 AM','Park once in the Valley','Aim for Yosemite Village Parking. Walk or take the free shuttle for the rest of the day. If parking is unavailable, follow ranger directions and use Wawona as the fallback.','Yosemite Village Parking'],
+['7:20 AM','Park once in the Valley','Aim for Yosemite Village Parking. Walk or take the free shuttle for the rest of the day. If parking is unavailable, follow ranger directions and try the Wawona Meadow Loop if parking there is available.','Yosemite Village Parking'],
 ['8:00 AM','Lower Yosemite Fall','Walk the easy one-mile loop together. Expect spray near the waterfall and stay off slippery rocks.','Lower Yosemite Fall Trailhead'],
 ['9:30 AM','Cook’s Meadow','Take the flat one-mile loop for wide views of Yosemite Falls and Half Dome. This is the group photo stop.','Cooks Meadow Loop'],
 ['11:15 AM','Picnic & rest','Eat packed lunches at an open designated picnic area near the Village. Allow extra time for shuttle queues.'],
 ['12:30 PM','Choose your afternoon','The moderate group heads to Happy Isles for the Vernal Fall Footbridge. The easy group can visit Mirror Lake or take a leisurely Village break. Stay in groups and agree on a turnaround time.','Happy Isles Trailhead'],
 ['3:45 PM','Regroup at the Welcome Center','Meet outside the Yosemite Valley Welcome Center. Take a headcount of all 11 before returning to the cars.','Yosemite Valley Welcome Center'],
-['4:30 PM','Back to Wawona','Allow extra time for outbound traffic. Enjoy a relaxed dinner at the cabin around 7 PM.']]};
-const grove={art:3,title:'Giant sequoias',desc:'Mariposa Grove, ancient trees and a lazy cabin afternoon.',events:[
-['7:00 AM','Breakfast at the cabin','Check Mariposa Grove shuttle hours and closures. Pack a picnic and leave early for the parking area.'],
+['4:30 PM','Back to Oakhurst','Allow extra time for outbound traffic. Enjoy a relaxed dinner at the house around 7 PM.']]};
+const grove={art:3,title:'Giant sequoias',desc:'Mariposa Grove, Wawona’s covered bridge and games back in Oakhurst.',events:[
+['6:15 AM','Breakfast at Quiet Ember','Check the grove shuttle schedule. Leave Oakhurst at 6:45 AM with a picnic and take CA-41 north to the South Entrance.'],
 ['7:40 AM','Mariposa Grove Welcome Plaza','Park near the South Entrance. Take the first convenient free shuttle if operating. The actual 2027 schedule is still to be confirmed.','Mariposa Grove Welcome Plaza'],
 ['8:45 AM','Grizzly Giant Loop','Walk 2 miles through the giant sequoias, stopping at the Grizzly Giant and California Tunnel Tree. Allow two hours. The shorter Big Trees Loop is an easy alternative.','Mariposa Grove Trailhead'],
 ['11:15 AM','Return shuttle','Allow for a queue. If the shuttle is unavailable, skip the grove and walk the Wawona Meadow Loop instead.'],
-['12:30 PM','Lunch in Wawona','Picnic in a designated area or return to the cabin. Keep food attended and pack away leftovers.'],
-['2:00 PM','A free afternoon','Choose the Wawona Meadow Loop if you still have energy, or spend the afternoon with cards and coffee on the deck.','Wawona Meadow Loop Trailhead'],
-['6:00 PM','The big group dinner','Make pasta, grill if permitted by the host and fire restrictions, and take a final cabin group photo.'],
+['12:30 PM','Lunch in Wawona','Drive north from the Welcome Plaza for a picnic in a designated area. Keep food attended and pack away leftovers.'],
+['1:30 PM','Wawona Covered Bridge','Explore the historic bridge and Yosemite History Center grounds if accessible. Head south to Oakhurst around 2:30 PM.','Wawona Covered Bridge'],
+['4:00 PM','Game room rematch','Take a break back at Quiet Ember before dinner.'],
+
+['6:00 PM','The big group dinner','Make pasta, grill if permitted by the host and fire restrictions, and take a final group photo.'],
 ['8:30 PM','Games & stargazing','Keep things quiet outside and enjoy the night sky from the property if conditions allow.']]};
-const departure={art:4,title:'One last stroll',desc:'Coffee, the covered bridge and the drive back home.',events:[
-['7:30 AM','Breakfast & pack up','Clear the fridge, collect trash and check every bedroom for forgotten chargers and clothes.'],
-['9:15 AM','Cabin checkout','Follow the host’s checkout requirements. The Redwoods lists a 10 AM checkout, but confirm the chosen rental.'],
-['9:45 AM','Wawona Covered Bridge','Walk through the historic covered bridge and explore the Yosemite History Center grounds if accessible.','Wawona Covered Bridge'],
-['10:45 AM','Head home','Both groups leave through the South Entrance toward Oakhurst. Leave room for holiday traffic and a lunch stop.'],
-['Afternoon','Homeward bound','Aim for late afternoon in Oakland and early evening in Los Angeles. Share arrival updates with the group.']]};
-const shortDeparture={art:3,title:'Sequoias & home',desc:'A short grove walk before heading back to both cities.',events:[
-['6:45 AM','Pack up early','Have breakfast, complete the host’s checkout instructions and load the cars. Keep valuables out of sight.'],
-['7:45 AM','Check out','Head south to the Mariposa Grove Welcome Plaza if the shuttle is running and roads are open.','Mariposa Grove Welcome Plaza'],
-['8:30 AM','Big Trees Loop','Ride the shuttle to the grove and walk the easy 0.3-mile loop together. Allow extra time for both shuttle rides. If service is unavailable or queues are long, visit the Wawona Covered Bridge instead.','Mariposa Grove Trailhead'],
-['10:30 AM','Return to the cars','Regroup, take a headcount, and leave through the South Entrance.'],
-['11:00 AM','Lunch stop & drive home','Both groups continue through Oakhurst before splitting off toward Oakland and LA. Expect holiday delays.']]};
+const departure={art:4,title:'Coffee & home',desc:'A slow breakfast in Oakhurst and the drive back to both cities.',events:[
+['7:30 AM','Breakfast & pack up','Finish the groceries and pack lunches. Check both game rooms, the bedrooms and outlets for forgotten belongings.'],
+['9:15 AM','House walkthrough','Follow the host’s checkout instructions. Adjust this morning’s times to match the confirmed checkout deadline.'],
+['10:00 AM','Head home from Oakhurst','Take one last group photo. The Oakland crew heads toward Madera and the LA crew takes CA-41 south toward Fresno. No park re-entry today.'],
+['Afternoon','Homeward bound','Allow extra time for holiday traffic and a lunch stop. Share arrival updates when safely parked.']]};
 function itinerary(){
-const days=nights===3?[arrival,valley,grove,departure]:[arrival,valley,shortDeparture];
-return days.map((d,i)=>({...d,date:['Friday, May 28','Saturday, May 29','Sunday, May 30','Monday, May 31'][i+3-nights]}))
+const days=[arrival,valley,grove,departure];
+
+return days.map((d,i)=>({...d,date:['Friday, May 28','Saturday, May 29','Sunday, May 30','Monday, May 31'][i]}))
 }
 function timeHTML(d){
 return '<div class="timeline">'+d.events.map(e=>`<div class="event"><time>${e[0]}</time><div><b>${e[1]}</b><p>${e[2]}</p>${e[3]?'<a href="'+map(e[3])+'" target="_blank" rel="noopener">Open map ↗</a>':''}</div></div>`).join('')+'</div>'
 }
-function chooseNights(n){
-nights=n;
-$('n3').setAttribute('aria-pressed',n===3);
-$('n2').setAttribute('aria-pressed',n===2);
+function renderTrip(){
+
 $('dates').textContent=tripDate();
 $('footerDates').textContent=tripDate()+' · 11 friends · Oakland + Los Angeles';
-$('intro').textContent=n===3?'Four days, three nights and two full days in the park.':'Three days, two nights and one full day in the Valley.';
-$('days').className='cards'+(n===2?' three':'');
+$('intro').textContent='Friday through Monday · Three nights in Oakhurst and two days in Yosemite.';
+
 $('days').innerHTML=itinerary().map((d,i)=>`<button class="day" onclick="showDay(${i})" aria-label="View ${d.date} itinerary"><canvas width="690" height="369" id="scene${i}" aria-hidden="true"></canvas><span class="badge">DAY 0${i+1}</span><div class="dayInfo"><div class="kicker">${d.date.replace(',',' ·')}</div><h3>${d.title}</h3><p>${d.desc}</p><div class="cardfoot flex">View schedule <span class="round">${icon('right',16)}</span></div></div></button>`).join('');
 itinerary().forEach((d,i)=>paint($('scene'+i),d.art));
-$('recommend').innerHTML=n===3?'<strong>Our recommendation is Friday through Monday.</strong> The extra night gives us a full waterfall day and a separate sequoia day. It also leaves room for a slow afternoon at the cabin.':'<strong>Saturday through Monday works for a shorter getaway.</strong> We keep the full Valley day and move the sequoias to checkout morning. Confirm that the Airbnb accepts a two-night holiday stay.';
+$('recommend').innerHTML='<strong>Saturday starts at 5:15 AM.</strong> The drive from Oakhurst to the Valley takes about 90 minutes before any gate delays. Pack breakfast on Friday night so we can aim to park before 8 AM.';
 renderAll();renderCabins();
 }
 function renderAll(){
@@ -462,7 +461,7 @@ const hikes=[
 ['Vernal Fall Footbridge','Happy Isles','Moderate','1.6 mi','400 ft','1–1.5 hr','A steep paved climb to the footbridge. Turn around here to avoid the wet granite steps above.','vernalnevadatrail.htm','<path d="M0 48 17 19 24 36 41 4 65 48" fill="#82a492"/><path d="M5 44Q23 26 34 39T60 24" stroke="#f6d599" stroke-width="4" fill="none" stroke-dasharray="4 4"/>'],
 ['Grizzly Giant Loop','Mariposa Grove','Moderate','2 mi','300 ft','1.5–2 hr','Ancient sequoias and the California Tunnel Tree. Plan around the seasonal grove shuttle.','wawonahikes.htm','<path d="M10 49 15 6H22L25 49M34 49 40 0H49L57 49" fill="#d88b53"/><path d="M7 12 18 0 30 12M30 9 46 0 60 9" fill="#9eb781"/>'],
 ['Mirror Lake','Yosemite Valley','Easy','2 mi','100 ft','1 hr','An out-and-back walk to the seasonal lake beneath Half Dome. This is the shorter lake route.','mirrorlaketrail.htm','<path d="M0 29 16 8 27 20 38 4Q50 4 64 30" fill="#aec2b2"/><path d="M0 32H64L42 46 27 36 16 44Z" fill="#86c0bc"/><path d="M12 38H52" stroke="#d7e8d8"/>'],
-['Wawona Meadow','Wawona','Easy','3.5 mi','Mostly flat','2–3 hr','A quieter forest and meadow loop near the cabin. The unpaved terrain can be uneven.','wawonahikes.htm','<circle cx="31" cy="19" r="13" fill="#e3ba76"/><path d="M0 42Q31 22 64 40V49H0" fill="#94ab69"/><path d="M6 35 15 6 24 35M41 37 50 12 59 37" fill="#bed0a0"/>']
+['Wawona Meadow','Wawona','Easy','3.5 mi','Mostly flat','2–3 hr','A quieter forest and meadow loop near the History Center. The unpaved terrain can be uneven.','wawonahikes.htm','<circle cx="31" cy="19" r="13" fill="#e3ba76"/><path d="M0 42Q31 22 64 40V49H0" fill="#94ab69"/><path d="M6 35 15 6 24 35M41 37 50 12 59 37" fill="#bed0a0"/>']
 ];
 function filterHikes(level,button){
 if(button)button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===button));
@@ -472,11 +471,7 @@ $('hikeGrid').innerHTML=hikes.filter(h=>level==='All'||h[2]===level).map(h=>`<ar
 <div class="metrics"><div><b>${h[3]}</b><small>Distance</small></div><div><b>${h[4]}</b><small>Gain</small></div><div><b>${h[5]}</b><small>Trail time</small></div></div>
 <a href="${nps+h[7]}" target="_blank" rel="noopener">Official trail guide ↗</a></article>`).join('')
 }
-const cabins=[
-{name:'Yosemite Mountain Lodge',key:'mountain',id:'21222865',tag:'Best for separate beds',guests:'16+',rooms:5,beds:16,desc:'Our first choice for 11 friends. A large deck, fireplace and plenty of sleeping spaces. Two downstairs suites have a separate entrance.'},
-{name:'River Lodge',key:'river',id:'21222616',tag:'Best river views',guests:'12',rooms:5,beds:8,desc:'Picture windows and a deck overlooking the South Fork of the Merced River. A good choice if at least three pairs are happy to share beds.'},
-{name:'Starlight Lodge',key:'starlight',id:'31389852',tag:'Best for relaxing',guests:'14',rooms:4,beds:7,desc:'A hot tub, wood-burning fireplace and spacious deck. Four bathrooms are helpful for a big group. Plan for more bed sharing.'}
-];
+
 function cabinArt(i){
 let sky=['#c0d7d0','#9dc6cd','#e7ab82'][i],wall=['#a65e37','#855335','#bc6740'][i],roof=['#2a5145','#414a48','#644638'][i];
 let tree=(x,y,h,f)=>`<g transform="translate(${x} ${y}) scale(${h/100})"><path d="M0 0V-83" stroke="${f}" stroke-width="4"/><path d="M0-100L-14-63H-8L-20-38H-12L-28-9H28L12-38H20L8-63H14Z" fill="${f}"/></g>`;
@@ -500,38 +495,33 @@ ${[178,203,228,253,278,303].map(x=>'<path d="M'+x+' 130V150" stroke="#5d402d" st
 ${tree(28,172,162,'#183e35')}${tree(68,170,112,'#235046')}${tree(364,172,157,'#183e35')}${tree(395,170,119,'#2d5446')}
 ${i===1?'<path d="M20 157h114m42 9h120m-8-9h60" stroke="#e2e6c6" stroke-width="2"/>':'<path d="M123 175 146 148H171L219 175" fill="#d8bb84"/>'}</svg>`
 }
-const cabinURL=i=>'https://www.airbnb.com/rooms/'+cabins[i].id+'?'+booking();
 function renderCabins(){
-$('cabins').innerHTML=cabins.map((c,i)=>`<article class="stay ${selected===i?'selected':''}">
-<div class="stayArt">${cabinArt(i)}<span class="badge">${c.tag}</span></div>
-<div class="stayBody"><h3>${c.name}</h3><div class="stayStats"><span>${icon('people',16)}${c.guests} guests</span><span>${icon('home',16)}${c.rooms} rooms</span><span>${icon('bed',16)}${c.beds} beds</span></div><p>${c.desc}</p>
-<a href="${cabinURL(i)}" target="_blank" rel="noopener" class="btn">Check Airbnb ↗</a>
-<button class="pick" aria-pressed="${selected===i}" onclick="pickCabin(${i})">${selected===i?'✓ Selected for our plan':'Select this cabin'}</button></div></article>`).join('');
-$('moreAir').href='https://www.airbnb.com/s/Wawona--California--United-States/homes?'+booking()+'&room_types%5B%5D=Entire%20home%2Fapt';
-$('selectedName').textContent=cabins[selected].name+' · '+nights+' nights';
-$('total').value=quotes[nights+'-'+selected]||'';calculate();
+$('houseArt').innerHTML=cabinArt(2);
+$('selectedName').textContent='Quiet Ember · 3 nights';
+calculate();
 }
-function pickCabin(i){selected=i;renderCabins()}
+
 function cash(x){return x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2})}
 function calculate(){
 let v=Number($('total').value);
 if(!Number.isFinite(v)||v<=0)v=0;
-quotes[nights+'-'+selected]=v;
+
 $('each').textContent=v?cash(v/11):'—';
 $('nightly').textContent=v?'Each · '+cash(v/11/nights)+' per person per night':'Per person · 11 ways';
 }
 const tasks=[
-'Confirm all 11 travelers and choose two or three nights.',
-'Book one cabin after checking the total, cancellation policy, bed layout and parking.',
+'Confirm the 11 travelers and share the May 28–31 dates with both car groups.',
+'Check the Quiet Ember reservation, bed layout, parking and check-in and checkout times.',
+
 'Check the 2027 park entry rules and applicable passes for every car.',
 'Assign drivers and confirm luggage space for the Oakland and LA crews.',
-'Download offline maps, cabin directions and the group meeting point.',
+'Download offline maps, house directions and the group meeting point.',
 'Pack sturdy shoes, light rain jackets, layers, sunscreen and water bottles.',
 'Assign groceries and meals. Remove food and scented items from cars overnight.',
 'Check trail closures, weather, road conditions and shuttle service before leaving.'
 ];
 $('checks').innerHTML=tasks.map((t,i)=>`<label><input type="checkbox" id="task${i}" onchange="progress()"><span>${t}</span></label>`).join('');
-const checkKey='yosemite2027-checklist';
+const checkKey='yosemite2027-oakhurst';
 try{let state=JSON.parse(localStorage.getItem(checkKey)||'[]');tasks.forEach((_,i)=>$('task'+i).checked=state[i]===true)}catch{}
 function progress(){
 const checked=tasks.map((_,i)=>$('task'+i).checked);
@@ -544,31 +534,29 @@ $('sources').innerHTML=Object.entries({reservations:'Entry reservations',fees:'F
 function siteLink(){
 if(!/^https?:$/.test(location.protocol))return '';
 const url=new URL(location.href);url.search='';url.hash='';
-url.searchParams.set('nights',nights);url.searchParams.set('stay',cabins[selected].key);return url.href;
+return url.href;
 }
 function sharePlan(){
 const url=siteLink();
 $('publicLink').hidden=!url;
 $('pageLink').value=url;
-$('shareHelp').textContent=url?'The link opens with these dates and this cabin. Prices and checklist progress stay on your device.':'This is a local copy. After publishing on GitHub Pages, open the site there to share a web link. You can copy the trip plan below now.';
+$('shareHelp').textContent=url?'The link opens the May 28–31 itinerary. Prices and checklist progress stay on your device.':'This is a local copy. After publishing on GitHub Pages, open the site there to share a web link. You can copy the trip plan below now.';
 $('summary').value=`🏔 YOSEMITE 2027
 Memorial Day weekend · ${tripDate()}
 11 friends · ${nights} nights
 ${url?'\nInteractive itinerary\n'+url+'\n':''}
 🚗 Oakland (6) — leave 9 AM
 🚙 LA (5) — leave 7:30 AM
-Meet 3:30 PM at Wawona General Store.
-${map('Wawona General Store')}
+Meet in Oakhurst at 3 PM Friday. Check the group chat for the grocery stop.
+Saturday departure 5:15 AM for Yosemite Valley.
+Sunday departure 6:45 AM for Mariposa Grove.
 
 ${itinerary().map((d,i)=>'DAY '+(i+1)+' · '+d.date+'\n'+d.title+' — '+d.desc).join('\n\n')}
 
-🏡 Proposed stay
-${cabins[selected].name}
-${cabins[selected].rooms} bedrooms · ${cabins[selected].beds} beds
-${cabinURL(selected)}
-Price and availability still to confirm.
+🏡 Quiet Ember · Oakhurst
+3 bedrooms · 5 beds · 3 bathrooms · 2 game rooms
+Check the group chat for the house pin. Check 2027 entry rules and trail conditions before leaving.
 
-Let's agree on dates, cabin and who’s driving before booking. Check 2027 entry rules and trail conditions.
 ${nps}reservations.htm`;
 $('copied').textContent='';$('nativeShare').hidden=!navigator.share;$('shareDialog').showModal();
 }
@@ -579,12 +567,12 @@ catch(e){t.focus();t.select();let ok=false;try{ok=document.execCommand('copy')}c
 }
 async function nativeShare(){
 const url=siteLink();
-try{await navigator.share(url?{title:'Yosemite 2027',text:'Yosemite · '+tripDate()+' · '+cabins[selected].name,url}:{title:'Yosemite 2027',text:$('summary').value})}
+try{await navigator.share(url?{title:'Yosemite 2027',text:'Yosemite · '+tripDate()+' · '+'Quiet Ember',url}:{title:'Yosemite 2027',text:$('summary').value})}
 catch(e){if(e.name!=='AbortError')await copyText(url?'pageLink':'summary')}
 }
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){let b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()}}));
 let oldExpanded=false;
 window.addEventListener('beforeprint',()=>{oldExpanded=expanded;expanded=true;renderAll()});
 window.addEventListener('afterprint',()=>{expanded=oldExpanded;renderAll()});
-filterHikes('All');chooseNights(nights);progress();paint($('landscape'));
+filterHikes('All');renderTrip();progress();paint($('landscape'));
 </script></body></html>
